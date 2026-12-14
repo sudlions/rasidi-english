@@ -1,0 +1,85 @@
+# science
+## 1
+atom|n|ذرة|Everything is made of atoms.
+chemical|n|مادة كيميائية|Some chemicals are dangerous.
+data|n|بيانات|We collected data from 500 people.
+experiment|n|تجربة|They did an experiment in the lab.
+gravity|n|الجاذبية|Gravity keeps us on the ground.
+laboratory|n|مختبر|She works in a laboratory.
+liquid|n|سائل|Water is a liquid.
+measure|v|يقيس|Measure the length of the table.
+method|n|طريقة / منهج|What method did you use?
+oxygen|n|الأكسجين|We need oxygen to live.
+planet|n|كوكب|Mars is the red planet.
+research|n|بحث|They are doing research on cancer.
+scientist|n|عالم|The scientist won a prize.
+solid|adj|صلب|Ice is solid water.
+temperature|n|درجة الحرارة|The temperature is 40 degrees.
+theory|n|نظرية|Einstein's theory of relativity
+universe|n|الكون|The universe is huge.
+weigh|v|يزن|How much do you weigh?
+energy|n|طاقة|Solar energy is clean.
+electricity|n|كهرباء|The village has no electricity.
+## 2
+analyze|v|يحلل|We analyzed the results.
+biology|n|علم الأحياء|She studies biology.
+cell|n|خلية|The human body has trillions of cells.
+chemistry|n|الكيمياء|He teaches chemistry.
+conclusion|n|استنتاج|What was your conclusion?
+density|n|كثافة|Water has a higher density than oil.
+dissolve|v|يذوب|Sugar dissolves in water.
+element|n|عنصر|Gold is a chemical element.
+evolution|n|التطور|the theory of evolution
+formula|n|صيغة / معادلة|the chemical formula for water
+gene|n|جين / مورّثة|Genes determine eye color.
+hypothesis|n|فرضية|Test your hypothesis.
+microscope|n|مجهر|Look at it under a microscope.
+molecule|n|جزيء|a water molecule
+observe|v|يراقب / يلاحظ|Scientists observed the stars.
+organism|n|كائن حي|living organisms
+particle|n|جسيم|tiny particles of dust
+physics|n|الفيزياء|the laws of physics
+radiation|n|إشعاع|exposure to radiation
+sample|n|عيّنة|a blood sample
+species|n|نوع (من الكائنات)|an endangered species
+substance|n|مادة|a toxic substance
+variable|n|متغير|Control all the variables.
+astronomy|n|علم الفلك|He's interested in astronomy.
+orbit|n|مدار|The moon is in orbit around the earth.
+magnet|n|مغناطيس|a fridge magnet
+telescope|n|تلسكوب / مقراب|We saw Saturn through a telescope.
+mass|n|كتلة|the mass of an object
+fossil|n|أحفورة|dinosaur fossils
+galaxy|n|مجرة|the Milky Way galaxy
+## 3
+catalyst|n|محفّز|a catalyst for change
+correlation|n|ارتباط / علاقة متبادلة|a correlation between diet and health
+empirical|adj|تجريبي / مستند إلى الملاحظة|empirical evidence
+genome|n|الجينوم|the human genome
+inert|adj|خامل|inert gases
+kinetic|adj|حركي|kinetic energy
+mutation|n|طفرة|a genetic mutation
+neuron|n|خلية عصبية|neurons in the brain
+photosynthesis|n|التمثيل الضوئي|Plants make food by photosynthesis.
+quantitative|adj|كمّي|quantitative research
+qualitative|adj|نوعي|qualitative data
+replicate|v|يكرر (تجربة)|Other scientists replicated the results.
+synthesis|n|تخليق / توليف|protein synthesis
+velocity|n|سرعة متجهة|the velocity of light
+viscosity|n|اللزوجة|the viscosity of oil
+anomaly|n|شذوذ / حالة غير طبيعية|a statistical anomaly
+compound|n|مركّب|a chemical compound
+spectrum|n|طيف|the color spectrum
+erosion|n|التعرية / التآكل|soil erosion
+peer review|n|مراجعة الأقران|The study passed peer review.
+## 4
+entropy|n|الإنتروبيا / الاعتلاج|Entropy always increases.
+isotope|n|نظير|radioactive isotopes
+symbiosis|n|تعايش تكافلي|symbiosis between plants and fungi
+taxonomy|n|علم التصنيف|plant taxonomy
+paradigm|n|نموذج فكري|a paradigm shift
+axiom|n|بديهية / مسلّمة|a mathematical axiom
+corollary|n|نتيجة لازمة|a corollary of the theory
+extrapolate|v|يستقرئ / يستنتج بالتمديد|We can extrapolate from the data.
+empiricism|n|التجريبية|the philosophy of empiricism
+falsifiable|adj|قابل للتفنيد|A scientific theory must be falsifiable.

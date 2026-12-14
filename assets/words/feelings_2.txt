@@ -1,0 +1,94 @@
+# feelings (2)
+## 1
+afraid|adj|خائف|Don't be afraid.
+amused|adj|مستمتع / مسرور|She looked amused.
+angry|adj|غاضب|Why are you angry?
+careful|adj|حذر|Be careful!
+careless|adj|مهمل|a careless mistake
+charming|adj|ساحر / جذاب|a charming smile
+clever|adj|ذكي|a clever idea
+cruel|adj|قاسٍ|Don't be cruel to animals.
+fond of|phr|مولع بـ|I'm fond of reading.
+friendly|adj|ودود|The staff are friendly.
+funny|adj|مضحك|a funny story
+gentle|adj|لطيف / رقيق|a gentle voice
+happiness|n|سعادة|Money can't buy happiness.
+hate|v|يكره|I hate waiting.
+lucky|adj|محظوظ|You're lucky!
+mean|adj|لئيم|Don't be mean.
+naughty|adj|شقي|a naughty boy
+pleased|adj|مسرور|I'm pleased to meet you.
+sad|adj|حزين|Why are you sad?
+scream|v|يصرخ|She screamed in fear.
+smile|v|يبتسم|Smile for the camera.
+sorrow|n|حزن|tears of sorrow
+surprised|adj|متفاجئ|I was surprised to see him.
+tears|n|دموع|tears of joy
+worried|adj|قلق|I'm worried about you.
+## 2
+anxiety|n|قلق|feelings of anxiety
+appreciative|adj|ممتن / مقدّر|I'm appreciative of your help.
+astonished|adj|مندهش|I was astonished by the news.
+awkward|adj|محرج / غير مريح|an awkward silence
+caring|adj|حنون / مهتم|a caring mother
+cautious|adj|حذر|a cautious driver
+competitive|adj|تنافسي|He's very competitive.
+dedicated|adj|مخلص / متفانٍ|a dedicated worker
+determined|adj|عازم / مصمم|She's determined to win.
+disgust|n|اشمئزاز|a look of disgust
+dread|v|يخشى / يرهب|I dread exams.
+easy-going|adj|متساهل / سهل المعشر|He's easy-going.
+energetic|adj|نشيط|an energetic child
+fascinated|adj|مفتون|I'm fascinated by space.
+fearless|adj|لا يخاف|a fearless leader
+flattered|adj|مسرور بالمديح|I'm flattered.
+forgiving|adj|متسامح|a forgiving person
+hard-working|adj|مجتهد|a hard-working student
+heartbroken|adj|مكسور القلب|She was heartbroken.
+helpless|adj|عاجز|I felt helpless.
+hesitant|adj|متردد|He was hesitant to speak.
+homesick|adj|مشتاق للوطن|I feel homesick.
+hurt|adj|مجروح المشاعر|I was hurt by his words.
+inspired|adj|ملهَم|I feel inspired.
+moody|adj|متقلب المزاج|a moody teenager
+open-minded|adj|منفتح الذهن|Be open-minded.
+panic|n|ذعر|in a panic
+reserved|adj|متحفظ|a reserved person
+satisfied|adj|راضٍ|satisfied customers
+self-confident|adj|واثق من نفسه|a self-confident woman
+shocked|adj|مصدوم|I was shocked by the price.
+sociable|adj|اجتماعي|She's very sociable.
+suspicious|adj|مرتاب / مشبوه|suspicious behavior
+tense|adj|متوتر|a tense moment
+thrilled|adj|متحمس جداً|I'm thrilled with the result.
+uneasy|adj|غير مرتاح / قلق|I feel uneasy about it.
+upbeat|adj|متفائل / مرح|an upbeat mood
+witty|adj|ذكي الدعابة|a witty remark
+amazed|adj|مذهول|I was amazed by her talent.
+ecstatic|adj|في غاية النشوة|She was ecstatic.
+## 3
+ambivalence|n|تناقض المشاعر|feelings of ambivalence
+apathetic|adj|لا مبالٍ|apathetic voters
+aloof|adj|منعزل / متعالٍ|He seemed aloof.
+compliant|adj|مطيع / ممتثل|a compliant child
+crestfallen|adj|مكتئب / خائب|He looked crestfallen.
+deceitful|adj|مخادع|a deceitful man
+dismayed|adj|مستاء / مذعور|We were dismayed by the news.
+earnest|adj|جاد / مخلص|an earnest young man
+empathetic|adj|متعاطف|an empathetic listener
+fretful|adj|قلق / متضجر|a fretful baby
+gracious|adj|كريم / لطيف|a gracious host
+haughty|adj|متعجرف|a haughty manner
+impassive|adj|جامد الملامح|an impassive face
+jaded|adj|مُنهك / ضجِر|jaded by routine
+listless|adj|فاتر / خامل|feeling listless
+nonchalant|adj|لا مبالٍ بهدوء|a nonchalant shrug
+obstinate|adj|عنيد|an obstinate refusal
+pensive|adj|متأمل / مستغرق في التفكير|a pensive mood
+quirky|adj|غريب الطباع بشكل محبب|a quirky sense of humor
+rebellious|adj|متمرد|a rebellious teenager
+vivacious|adj|مفعم بالحيوية|a vivacious girl
+zest|n|حماس / شغف|zest for life
+humility|n|التواضع|great humility
+grudge|n|ضغينة|hold a grudge
+fortitude|n|جلَد / صبر|fortitude in adversity

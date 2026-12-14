@@ -1,0 +1,69 @@
+# science (2)
+## 1
+acid|n|حمض|Lemon juice contains acid.
+area|n|مساحة / منطقة|Calculate the area of the room.
+average|n|معدل / متوسط|the average of the numbers
+boil|v|يغلي|Water boils at 100°C.
+calculate|v|يحسب|calculate the speed
+degree|n|درجة|It's 30 degrees today.
+freeze|v|يتجمد|Water freezes at 0°C.
+gas|n|غاز|Oxygen is a gas.
+heat|n|حرارة|the heat of the sun
+invention|n|اختراع|the invention of the wheel
+melt|v|يذوب / ينصهر|The ice melted.
+metal|n|معدن|Iron is a metal.
+percent|n|بالمئة|50 percent
+plastic|n|بلاستيك|a plastic bottle
+rocket|n|صاروخ|The rocket was launched.
+shape|n|شكل|a round shape
+space|n|الفضاء / مساحة|travel into space
+speed|n|سرعة|the speed of light
+surface|n|سطح|the earth's surface
+weight|n|وزن|the weight of the box
+## 2
+astronaut|n|رائد فضاء|The astronaut walked on the moon.
+bacteria|n|بكتيريا|harmful bacteria
+carbon dioxide|n|ثاني أكسيد الكربون|Plants absorb carbon dioxide.
+circuit|n|دائرة كهربائية|an electric circuit
+current|n|تيار|electric current
+DNA|n|الحمض النووي|DNA testing
+equation|n|معادلة|solve the equation
+evaporate|v|يتبخر|The water evaporated.
+force|n|قوة|the force of gravity
+friction|n|احتكاك|Friction produces heat.
+genetic|adj|وراثي / جيني|genetic disease
+geology|n|علم طبقات الأرض|She studies geology.
+hydrogen|n|الهيدروجين|Water contains hydrogen.
+lens|n|عدسة|a camera lens
+mineral|n|معدن (خام)|minerals in the soil
+nuclear|adj|نووي|nuclear energy
+probability|n|احتمال|the probability of rain
+pressure|n|ضغط|air pressure
+reaction|n|تفاعل|a chemical reaction
+satellite|n|قمر صناعي|a weather satellite
+solar system|n|المجموعة الشمسية|the planets of the solar system
+statistics|n|إحصاء|statistics show a rise
+technique|n|تقنية|a laboratory technique
+virus|n|فيروس|The flu is caused by a virus.
+voltage|n|جهد كهربائي|high voltage
+## 3
+algorithm|n|خوارزمية|a sorting algorithm
+amplitude|n|السعة|wave amplitude
+biochemistry|n|الكيمياء الحيوية|a degree in biochemistry
+calibrate|v|يعاير|calibrate the instrument
+chromosome|n|كروموسوم / صبغي|human chromosomes
+condense|v|يتكاثف / يكثّف|Steam condenses on glass.
+conductor|n|موصل|Copper is a good conductor.
+electron|n|إلكترون|electrons and protons
+enzyme|n|إنزيم|digestive enzymes
+inertia|n|القصور الذاتي|the law of inertia
+infrared|adj|تحت الأحمر|infrared light
+magnitude|n|شدة / قدر|an earthquake of magnitude 6
+microorganism|n|كائن دقيق|microorganisms in water
+nucleus|n|نواة|the nucleus of a cell
+oscillate|v|يتذبذب|oscillate between two points
+protocol|n|بروتوكول|experimental protocol
+sedimentary|adj|رسوبي|sedimentary rocks
+thermodynamics|n|الديناميكا الحرارية|the laws of thermodynamics
+trajectory|n|مسار|the trajectory of the rocket
+wavelength|n|طول الموجة|light wavelength

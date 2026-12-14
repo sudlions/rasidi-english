@@ -1,0 +1,90 @@
+# technology & computers
+## 1
+app|n|تطبيق|Download the app for free.
+battery|n|بطارية|My phone battery is low.
+browser|n|متصفح|Open the link in your browser.
+charger|n|شاحن|Have you seen my charger?
+delete|v|يحذف|Don't delete that file.
+device|n|جهاز|You can use any device.
+digital|adj|رقمي|We live in a digital age.
+download|v|ينزّل / يحمّل|Download the file to your computer.
+upload|v|يرفع (ملفاً)|Upload your photo here.
+keyboard|n|لوحة المفاتيح|The keyboard is not working.
+laptop|n|حاسوب محمول|I bought a new laptop.
+network|n|شبكة|The network is down.
+password|n|كلمة المرور|Don't share your password.
+screen|n|شاشة|The screen is too bright.
+software|n|برمجيات|You need to update the software.
+hardware|n|العتاد / المكونات المادية|computer hardware
+storage|n|تخزين|The phone has 128GB of storage.
+update|n|تحديث|Install the latest update.
+username|n|اسم المستخدم|Enter your username and password.
+website|n|موقع إلكتروني|Visit our website for details.
+wireless|adj|لاسلكي|wireless headphones
+install|v|يثبّت|Install the program first.
+connect|v|يتصل / يوصل|Connect to the Wi-Fi.
+file|n|ملف|Save the file before closing.
+folder|n|مجلد|Put the photos in a new folder.
+print|v|يطبع|Please print two copies.
+search engine|n|محرك بحث|Google is a search engine.
+online|adv|عبر الإنترنت|I shop online.
+virus|n|فيروس|The computer has a virus.
+backup|n|نسخة احتياطية|Always keep a backup.
+## 2
+algorithm|n|خوارزمية|The algorithm recommends videos.
+artificial intelligence|n|الذكاء الاصطناعي|Artificial intelligence is changing jobs.
+bandwidth|n|عرض النطاق الترددي|We need more bandwidth.
+breach|n|اختراق / انتهاك|a data breach
+cloud computing|n|الحوسبة السحابية|Many companies use cloud computing.
+compatible|adj|متوافق|Is this app compatible with my phone?
+configure|v|يضبط إعدادات|Configure the router first.
+cyber security|n|الأمن السيبراني|She works in cyber security.
+database|n|قاعدة بيانات|The database stores customer records.
+debug|v|يصحح أخطاء البرنامج|It took hours to debug the code.
+encrypt|v|يشفّر|Messages are encrypted end-to-end.
+feature|n|خاصية|The new feature saves time.
+firewall|n|جدار ناري|The firewall blocks attacks.
+gadget|n|أداة / جهاز صغير|He loves new gadgets.
+interface|n|واجهة|The interface is easy to use.
+malware|n|برمجية خبيثة|The email contained malware.
+navigate|v|يتنقل / يستكشف|It's easy to navigate the website.
+obsolete|adj|قديم / مهجور|Floppy disks are obsolete.
+platform|n|منصة|a social media platform
+privacy|n|الخصوصية|Protect your online privacy.
+processor|n|معالج|a fast processor
+program|v|يبرمج|She learned to program in Python.
+robot|n|روبوت|Robots build cars in factories.
+server|n|خادم|The server crashed last night.
+streaming|n|بث مباشر|video streaming services
+user-friendly|adj|سهل الاستخدام|The app is very user-friendly.
+virtual|adj|افتراضي|virtual reality
+automate|v|يؤتمت|We automated the process.
+innovation|n|ابتكار|Technology drives innovation.
+crash|v|يتعطل فجأة|My computer crashed.
+## 3
+authentication|n|المصادقة / التحقق من الهوية|two-factor authentication
+blockchain|n|سلسلة الكتل|Bitcoin uses blockchain technology.
+cryptocurrency|n|عملة مشفرة|He invested in cryptocurrency.
+deploy|v|ينشر (برنامجاً)|We deployed the new version today.
+emulate|v|يحاكي|The software emulates an old console.
+infrastructure|n|بنية تحتية|digital infrastructure
+interoperability|n|قابلية التشغيل البيني|interoperability between systems
+latency|n|زمن الاستجابة / التأخير|low latency
+machine learning|n|تعلم الآلة|machine learning models
+open-source|adj|مفتوح المصدر|open-source software
+optimize|v|يحسّن الأداء|Optimize the images for the web.
+prototype|n|نموذج أولي|They built a prototype.
+redundancy|n|تكرار احتياطي|We have redundancy in our servers.
+scalability|n|قابلية التوسع|The system has good scalability.
+vulnerability|n|ثغرة أمنية|They fixed a security vulnerability.
+algorithmic|adj|خوارزمي|algorithmic trading
+autonomous|adj|ذاتي التشغيل / مستقل|autonomous vehicles
+biometric|adj|بيومتري / حيوي|biometric data
+quantum computing|n|الحوسبة الكمية|quantum computing research
+syntax|n|بناء الجملة البرمجية|a syntax error
+## 4
+obfuscation|n|تعمية / تشويش الشيفرة|code obfuscation
+heuristic|adj|استكشافي / تجريبي|a heuristic approach
+idempotent|adj|متساوي القوة (لا يتغير بالتكرار)|an idempotent operation
+deprecated|adj|متقادم / غير مستحسن|This function is deprecated.
+ubiquitous computing|n|الحوسبة واسعة الانتشار|the age of ubiquitous computing

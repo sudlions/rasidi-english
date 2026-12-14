@@ -1,0 +1,110 @@
+# health & medicine
+## 1
+ache|n|ألم مستمر / وجع|I have a stomach ache.
+allergy|n|حساسية|He has an allergy to nuts.
+ambulance|n|سيارة إسعاف|Call an ambulance!
+bandage|n|ضمادة|The nurse put a bandage on my arm.
+bleed|v|ينزف|His nose was bleeding.
+blood pressure|n|ضغط الدم|The doctor checked my blood pressure.
+breathe|v|يتنفس|Breathe in deeply.
+cough|n|سعال|I have a bad cough.
+cure|n|علاج شافٍ|There is no cure for the common cold.
+diet|n|حمية / نظام غذائي|She's on a diet.
+disease|n|مرض|Heart disease is very common.
+fever|n|حمى|The child has a high fever.
+heal|v|يلتئم / يشفى|The wound healed quickly.
+illness|n|مرض|He recovered from a long illness.
+infection|n|عدوى / التهاب|an ear infection
+injury|n|إصابة|He suffered a knee injury.
+medicine|n|دواء|Take this medicine twice a day.
+nurse|n|ممرض/ة|The nurse took my temperature.
+operation|n|عملية جراحية|She had an operation on her back.
+pain|n|ألم|I have a pain in my chest.
+patient|n|مريض|The doctor examined the patient.
+pharmacy|n|صيدلية|You can buy it at the pharmacy.
+pill|n|حبة دواء|Take one pill after meals.
+prescription|n|وصفة طبية|You need a prescription for this drug.
+recover|v|يتعافى|He is recovering from surgery.
+sore throat|n|التهاب الحلق|I have a sore throat.
+symptom|n|عَرَض|What are your symptoms?
+treatment|n|علاج|The treatment was successful.
+vitamin|n|فيتامين|Oranges are rich in vitamin C.
+weight|n|وزن|He lost a lot of weight.
+wound|n|جرح|Clean the wound carefully.
+headache|n|صداع|I have a terrible headache.
+dizzy|adj|مصاب بالدوار|I feel dizzy.
+healthy|adj|صحي / بصحة جيدة|Eat healthy food.
+exercise|n|تمرين رياضي|Exercise is good for your heart.
+## 2
+addiction|n|إدمان|drug addiction
+antibiotic|n|مضاد حيوي|The doctor prescribed antibiotics.
+chronic|adj|مزمن|chronic back pain
+diagnosis|n|تشخيص|The diagnosis was confirmed.
+dose|n|جرعة|Don't exceed the recommended dose.
+epidemic|n|وباء|a flu epidemic
+fatigue|n|إرهاق|Symptoms include fatigue and fever.
+immune|adj|مناعي / محصّن|the immune system
+infectious|adj|معدٍ|an infectious disease
+insomnia|n|أرق|He suffers from insomnia.
+mental health|n|الصحة النفسية|Mental health is as important as physical health.
+nutrition|n|تغذية|Good nutrition is important for kids.
+obesity|n|سمنة|Obesity is a growing problem.
+outbreak|n|تفشٍّ|an outbreak of cholera
+painkiller|n|مسكّن|Take a painkiller for the headache.
+physician|n|طبيب|Consult your physician.
+pregnant|adj|حامل|She is six months pregnant.
+recovery|n|تعافٍ|He made a full recovery.
+side effect|n|أثر جانبي|The drug has few side effects.
+specialist|n|أخصائي|He was referred to a specialist.
+surgeon|n|جرّاح|a heart surgeon
+surgery|n|جراحة|She needs surgery on her knee.
+therapy|n|علاج / معالجة|physical therapy
+vaccine|n|لقاح|The vaccine protects against flu.
+ward|n|جناح (في مستشفى)|the children's ward
+contagious|adj|معدٍ (بالملامسة)|The disease is highly contagious.
+diabetes|n|السكري|He has type 2 diabetes.
+inflammation|n|التهاب|inflammation of the joints
+sprain|n|التواء|an ankle sprain
+x-ray|n|أشعة سينية|The x-ray showed a broken bone.
+cholesterol|n|الكوليسترول|high cholesterol
+calorie|n|سعرة حرارية|This drink is high in calories.
+hygiene|n|النظافة الصحية|Good hygiene prevents disease.
+pulse|n|نبض|The nurse checked his pulse.
+stroke|n|سكتة دماغية|He had a stroke last year.
+## 3
+acute|adj|حاد|acute pain
+anesthesia|n|تخدير|The surgery was done under general anesthesia.
+benign|adj|حميد|The tumor was benign.
+malignant|adj|خبيث|a malignant tumor
+cardiovascular|adj|قلبي وعائي|cardiovascular disease
+chronic fatigue|n|التعب المزمن|chronic fatigue syndrome
+deficiency|n|نقص|iron deficiency
+dehydration|n|الجفاف|Dehydration is dangerous in hot weather.
+dementia|n|الخرف|Her grandmother has dementia.
+fracture|n|كسر|a hip fracture
+hereditary|adj|وراثي|a hereditary disease
+immunity|n|مناعة|herd immunity
+lethal|adj|مميت|a lethal dose
+metabolism|n|الأيض / التمثيل الغذائي|Exercise boosts your metabolism.
+pandemic|n|جائحة|the COVID-19 pandemic
+placebo|n|دواء وهمي|The patients were given a placebo.
+prognosis|n|توقع سير المرض|The prognosis is good.
+rehabilitation|n|إعادة التأهيل|a rehabilitation center
+relapse|n|انتكاسة|He suffered a relapse.
+sedentary|adj|قليل الحركة|a sedentary lifestyle
+terminal|adj|عضال / في مرحلة نهائية|terminal cancer
+transplant|n|زراعة عضو|a kidney transplant
+tumor|n|ورم|a brain tumor
+vaccination|n|تطعيم|vaccination programs
+paralysis|n|شلل|paralysis of the legs
+## 4
+asymptomatic|adj|بلا أعراض|Many patients were asymptomatic.
+comorbidity|n|مرض مصاحب|patients with comorbidities
+contraindication|n|مانع استعمال|Pregnancy is a contraindication for this drug.
+iatrogenic|adj|ناتج عن العلاج الطبي|an iatrogenic infection
+idiopathic|adj|مجهول السبب|idiopathic pain
+palliative|adj|ملطّف / تسكيني|palliative care
+pathogen|n|مُمرض / عامل مسبب للمرض|bacterial pathogens
+prophylactic|adj|وقائي|prophylactic treatment
+salutary|adj|مفيد / صحي|a salutary effect
+debilitating|adj|منهك / مضعف|a debilitating illness

@@ -1,0 +1,80 @@
+# environment & nature
+## 1
+climate|n|مناخ|The climate here is hot and dry.
+coast|n|ساحل|We drove along the coast.
+desert|n|صحراء|the Empty Quarter desert
+drought|n|جفاف|The drought killed the crops.
+earthquake|n|زلزال|a strong earthquake
+environment|n|البيئة|Protect the environment.
+flood|n|فيضان|The flood destroyed many homes.
+forest|n|غابة|a tropical forest
+fuel|n|وقود|The car is low on fuel.
+harvest|n|حصاد|the date harvest
+recycle|v|يعيد التدوير|We recycle paper and plastic.
+pollution|n|تلوث|air pollution
+rubbish|n|نفايات|Don't leave rubbish on the beach.
+season|n|موسم / فصل|the rainy season
+storm|n|عاصفة|a sand storm
+valley|n|وادٍ|a green valley
+waste|n|هدر / نفايات|Don't waste water.
+wildlife|n|الحياة البرية|protect wildlife
+volcano|n|بركان|an active volcano
+oil|n|نفط / زيت|Saudi Arabia produces oil.
+## 2
+carbon|n|كربون|carbon emissions
+conservation|n|الحفاظ على البيئة|wildlife conservation
+contaminate|v|يلوّث|The water was contaminated.
+deforestation|n|إزالة الغابات|Deforestation is a serious problem.
+ecosystem|n|نظام بيئي|a fragile ecosystem
+emission|n|انبعاث|reduce gas emissions
+endangered|adj|مهدد بالانقراض|endangered animals
+extinct|adj|منقرض|Dinosaurs are extinct.
+fertile|adj|خصب|fertile soil
+global warming|n|الاحتباس الحراري|the effects of global warming
+greenhouse effect|n|ظاهرة الاحتباس الحراري|the greenhouse effect
+habitat|n|موطن طبيعي|the animal's natural habitat
+landscape|n|منظر طبيعي|a beautiful landscape
+organic|adj|عضوي|organic food
+pesticide|n|مبيد حشرات|harmful pesticides
+renewable|adj|متجدد|renewable energy
+resource|n|مورد|natural resources
+solar|adj|شمسي|solar panels
+sustainable|adj|مستدام|sustainable development
+toxic|adj|سام|toxic waste
+irrigation|n|ري|irrigation systems
+climate change|n|تغير المناخ|the fight against climate change
+fossil fuel|n|الوقود الأحفوري|We depend on fossil fuels.
+species|n|نوع حيواني أو نباتي|rare species
+disaster|n|كارثة|a natural disaster
+## 3
+biodiversity|n|التنوع البيولوجي|loss of biodiversity
+biodegradable|adj|قابل للتحلل|biodegradable bags
+carbon footprint|n|البصمة الكربونية|Reduce your carbon footprint.
+desertification|n|التصحر|Desertification threatens farmland.
+ecological|adj|بيئي|an ecological disaster
+emissions trading|n|تجارة الانبعاثات|an emissions trading scheme
+erosion|n|تعرية|coastal erosion
+hazardous|adj|خطِر|hazardous materials
+mitigation|n|تخفيف الآثار|climate mitigation
+offset|v|يعوّض / يوازن|offset carbon emissions
+precipitation|n|هطول الأمطار|annual precipitation
+reforestation|n|إعادة التشجير|reforestation projects
+scarcity|n|ندرة|water scarcity
+sewage|n|مياه الصرف|sewage treatment
+deplete|v|يستنزف|deplete the ozone layer
+arid|adj|قاحل / جاف|an arid region
+flora|n|النباتات|the flora of the desert
+fauna|n|الحيوانات|local fauna
+tsunami|n|تسونامي|The tsunami hit the coast.
+glacier|n|نهر جليدي|melting glaciers
+## 4
+anthropogenic|adj|ناتج عن نشاط بشري|anthropogenic climate change
+eutrophication|n|التخثث (زيادة المغذيات في الماء)|eutrophication of lakes
+sequestration|n|احتجاز (الكربون)|carbon sequestration
+verdant|adj|أخضر يانع|verdant hills
+pristine|adj|بِكر / نقي|pristine beaches
+denude|v|يُعرّي / يجرّد|hills denuded of trees
+inclement|adj|عاصف / قاسٍ (طقس)|inclement weather
+torrid|adj|شديد الحرارة|a torrid summer
+desiccated|adj|مجفف|desiccated land
+effluent|n|مخلفات سائلة|industrial effluent

@@ -1,0 +1,69 @@
+# tech (2)
+## 1
+attachment|n|مرفق|Open the attachment.
+camera|n|كاميرا|a phone camera
+click|v|ينقر|Click on the link.
+copy|v|ينسخ|Copy and paste the text.
+cursor|n|مؤشر|Move the cursor.
+email|n|بريد إلكتروني|Send me an email.
+headphones|n|سماعات رأس|wireless headphones
+icon|n|أيقونة|Tap the icon.
+inbox|n|صندوق الوارد|Check your inbox.
+link|n|رابط|Send me the link.
+memory|n|ذاكرة|The phone memory is full.
+monitor|n|شاشة حاسوب|a large monitor
+mouse|n|فأرة|a wireless mouse
+offline|adv|دون اتصال|work offline
+paste|v|يلصق|paste the text here
+printer|n|طابعة|The printer is out of paper.
+scan|v|يمسح ضوئياً|Scan the document.
+screenshot|n|لقطة شاشة|Take a screenshot.
+settings|n|الإعدادات|Go to settings.
+tablet|n|جهاز لوحي|I read on my tablet.
+## 2
+accessibility|n|إمكانية الوصول|accessibility features
+analytics|n|التحليلات|web analytics
+bug|n|خلل برمجي|There's a bug in the app.
+chatbot|n|روبوت محادثة|Ask the chatbot.
+cookie|n|ملف تعريف الارتباط|accept cookies
+data center|n|مركز بيانات|a large data center
+digital literacy|n|المهارات الرقمية|improve digital literacy
+domain name|n|اسم النطاق|buy a domain name
+glitch|n|خلل بسيط|a technical glitch
+hack|v|يخترق|His account was hacked.
+hacker|n|مخترق|Hackers stole the data.
+link up|phr|يربط|link up the devices
+notification|n|إشعار|Turn off notifications.
+operating system|n|نظام التشغيل|Android is an operating system.
+pixel|n|بكسل|a 12-megapixel camera
+podcast|n|بودكاست|I listen to podcasts.
+reboot|v|يعيد التشغيل|Reboot your computer.
+resolution|n|دقة (الشاشة)|high resolution
+search bar|n|شريط البحث|Type in the search bar.
+smart device|n|جهاز ذكي|smart devices at home
+spam|n|بريد مزعج|spam emails
+subscribe|v|يشترك|Subscribe to the channel.
+sync|v|يزامن|sync your contacts
+tap|v|ينقر بخفة|Tap the screen.
+touchscreen|n|شاشة لمس|a touchscreen laptop
+troubleshoot|v|يستكشف الأعطال ويصلحها|troubleshoot the problem
+two-factor|adj|ثنائي العوامل|two-factor authentication
+upgrade|n|ترقية|a software upgrade
+user|n|مستخدم|millions of users
+version|n|إصدار|the latest version
+## 3
+API|n|واجهة برمجة التطبيقات|The app uses a weather API.
+augmented reality|n|الواقع المعزز|augmented reality games
+big data|n|البيانات الضخمة|big data analysis
+compression|n|ضغط (البيانات)|file compression
+cybercrime|n|الجرائم الإلكترونية|the rise of cybercrime
+data mining|n|التنقيب في البيانات|data mining techniques
+digitize|v|يرقمن|digitize old records
+encryption|n|التشفير|strong encryption
+firmware|n|البرامج الثابتة|update the firmware
+internet of things|n|إنترنت الأشياء|the internet of things
+neural network|n|شبكة عصبية|a deep neural network
+phishing|n|التصيد الاحتيالي|a phishing email
+ransomware|n|برمجية الفدية|a ransomware attack
+repository|n|مستودع|a code repository
+source code|n|الشيفرة المصدرية|open the source code

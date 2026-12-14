@@ -1,0 +1,49 @@
+# media & arts (2)
+## 1
+album|n|ألبوم|a new album
+band|n|فرقة موسيقية|a rock band
+cartoon|n|رسوم متحركة|children's cartoons
+comedy|n|كوميديا|a romantic comedy
+concert|n|حفل موسيقي|a live concert
+drama|n|دراما|a TV drama
+gallery|n|معرض فني|an art gallery
+hero|n|بطل|the hero of the story
+horror|n|رعب|a horror film
+museum|n|متحف|the National Museum
+news|n|أخبار|the evening news
+photograph|n|صورة فوتوغرافية|an old photograph
+poet|n|شاعر|a famous poet
+reporter|n|مراسل|a TV reporter
+show|n|عرض / برنامج|a TV show
+## 2
+animation|n|رسوم متحركة / تحريك|computer animation
+applause|n|تصفيق|loud applause
+blockbuster|n|فيلم ناجح جداً|a summer blockbuster
+caption|n|تعليق على صورة|Write a caption.
+cast|n|طاقم الممثلين|an excellent cast
+chapter|n|فصل (من كتاب)|the first chapter
+commercial|n|إعلان تجاري|a TV commercial
+correspondent|n|مراسل|a foreign correspondent
+fiction|n|أدب خيالي|science fiction
+footage|n|لقطات مصورة|news footage
+host|n|مقدم برنامج|a TV host
+illustration|n|رسم توضيحي|book illustrations
+lyrics|n|كلمات الأغنية|Who wrote the lyrics?
+newsletter|n|نشرة إخبارية|a weekly newsletter
+paparazzi|n|مصورو المشاهير|chased by paparazzi
+premiere|n|العرض الأول|the film premiere
+rehearsal|n|بروفة / تمرين|a dress rehearsal
+soundtrack|n|موسيقى تصويرية|the film soundtrack
+spoiler|n|حرق الأحداث|No spoilers, please!
+trailer|n|إعلان فيلم|Have you seen the trailer?
+## 3
+broadsheet|n|صحيفة رصينة كبيرة الحجم|a serious broadsheet
+calligraphy|n|فن الخط|Arabic calligraphy
+cinematography|n|التصوير السينمائي|beautiful cinematography
+clickbait|n|عناوين خادعة لجذب النقرات|Don't fall for clickbait.
+curator|n|أمين متحف|the museum curator
+disinformation|n|تضليل متعمد|a disinformation campaign
+embargo|n|حظر نشر|a press embargo
+fact-check|v|يتحقق من الحقائق|Always fact-check the news.
+mural|n|جدارية|a colorful mural
+pseudonym|n|اسم مستعار|He writes under a pseudonym.

@@ -1,0 +1,456 @@
+# general (3) advanced
+## 3
+abide by|phr|يلتزم بـ|abide by the rules
+abstain|v|يمتنع|abstain from voting
+accentuate|v|يُبرز|accentuate the positive
+accolade|n|إشادة / تكريم|the highest accolade
+acumen|n|فطنة / حِذق|business acumen
+adamant|adj|مُصرّ / عنيد|He was adamant that he was right.
+adept|adj|ماهر / بارع|adept at solving problems
+adhere to|phr|يتمسك بـ|adhere to principles
+adjourn|v|يرفع الجلسة / يؤجل|The meeting was adjourned.
+advocate|n|مدافع / مناصر|an advocate of reform
+affiliation|n|انتماء / ارتباط|political affiliation
+aftermath|n|العواقب / ما بعد الحدث|in the aftermath of the war
+allude|v|يُلمّح|He alluded to the problem.
+ambiguity|n|غموض|There's no ambiguity here.
+amenable|adj|متقبّل / مطواع|amenable to change
+amiable|adj|ودود / لطيف|an amiable man
+animosity|n|عداوة|animosity between them
+annex|v|يضم / يلحق|annex territory
+antagonize|v|يستعدي|Don't antagonize him.
+apex|n|قمة / ذروة|the apex of his career
+appease|v|يسترضي|appease the critics
+apprehend|v|يقبض على / يدرك|The thief was apprehended.
+aptitude|n|موهبة / استعداد|an aptitude for languages
+arbitrator|n|محكّم|an independent arbitrator
+archaic|adj|قديم / مهجور|archaic laws
+ardent|adj|متحمس / متّقد|an ardent supporter
+assimilate|v|يستوعب / يندمج|assimilate information
+astute|adj|داهية / ذكي|an astute businessman
+attest|v|يشهد / يُثبت|I can attest to his honesty.
+augment|v|يزيد / يعزز|augment your income
+auspicious|adj|ميمون / مبشّر|an auspicious start
+authoritative|adj|موثوق / ذو سلطة|an authoritative source
+avid|adj|شغوف / نهم|an avid reader
+baffle|v|يحيّر|The problem baffled the experts.
+bequeath|v|يورّث / يوصي بـ|She bequeathed her house to charity.
+bewildered|adj|مذهول / حائر|He looked bewildered.
+blunt|adj|صريح / حاد / غير حاد (شفرة)|To be blunt, it's bad.
+bona fide|adj|حقيقي / أصيل|a bona fide expert
+bountiful|adj|وفير|a bountiful harvest
+brink|n|حافة|on the brink of war
+buoyant|adj|مزدهر / طافٍ|a buoyant economy
+bureaucratic|adj|بيروقراطي|bureaucratic delays
+cajole|v|يُلاطف ليقنع|She cajoled him into coming.
+calamity|n|مصيبة / كارثة|a natural calamity
+camaraderie|n|روح الزمالة|camaraderie among soldiers
+candor|n|صراحة|I appreciate your candor.
+capitulate|v|يستسلم|capitulate to demands
+censure|n|لوم رسمي|a vote of censure
+chronological|adj|زمني / متسلسل|in chronological order
+clandestine|adj|سري|a clandestine meeting
+coerce|v|يُكره / يجبر|coerced into signing
+cognizant|adj|مدرك / عالم بـ|cognizant of the risks
+collusion|n|تواطؤ|collusion between companies
+commemorate|v|يُحيي ذكرى|commemorate the victims
+commendable|adj|جدير بالثناء|a commendable effort
+commensurate|adj|متناسب مع|salary commensurate with experience
+compassionate|adj|رحيم / عطوف|a compassionate nurse
+complement|n|مُكمّل|a perfect complement
+complicity|n|تواطؤ / مشاركة في الجرم|complicity in the crime
+concede|v|يعترف / يتنازل|He conceded defeat.
+concur|v|يوافق|I concur with your view.
+condone|v|يتغاضى عن|We cannot condone violence.
+confide|v|يأتمن على سر|She confided in me.
+conjecture|n|تخمين / حدس|pure conjecture
+connoisseur|n|خبير ذوّاقة|a coffee connoisseur
+conscientious|adj|حي الضمير|a conscientious student
+consolidate|v|يعزز / يدمج|consolidate power
+conspicuous|adj|بارز / لافت|a conspicuous mistake
+contemptuous|adj|محتقر / مزدرٍ|a contemptuous look
+contention|n|نزاع / رأي|a point of contention
+contingency|n|طارئ / احتمال|a contingency plan
+convene|v|يعقد / يجتمع|convene a meeting
+conviction|n|اقتناع راسخ / إدانة|religious convictions
+cordial|adj|ودّي|a cordial welcome
+counteract|v|يُبطل مفعول|counteract the effects
+covert|adj|خفي / سري|covert operations
+culminate|v|يبلغ الذروة|culminate in victory
+curb|v|يكبح|curb inflation
+curtail|v|يقلص / يحد من|curtail spending
+cynicism|n|سخرية / تشاؤم|public cynicism
+dearth|n|ندرة / شح|a dearth of information
+debacle|n|فشل ذريع|The project was a debacle.
+decipher|v|يفك رموز|decipher the code
+decisive|adj|حاسم|a decisive victory
+decree|n|مرسوم|a royal decree
+defiance|n|تحدٍّ / عصيان|an act of defiance
+delineate|v|يحدد / يرسم|delineate the boundaries
+delusion|n|وهم|delusions of grandeur
+demise|n|زوال / وفاة|the demise of the company
+demolish|v|يهدم|demolish the building
+denounce|v|يشجب / يندد|denounce terrorism
+deplore|v|يستنكر|We deplore this attack.
+deploy|v|ينشر|deploy troops
+deprivation|n|حرمان|sleep deprivation
+deride|v|يسخر من|derided by critics
+designate|v|يعيّن|designated driver
+destitute|adj|معدم|destitute families
+detain|v|يحتجز|detained by police
+deterrent|n|رادع|a nuclear deterrent
+devoid|adj|خالٍ من|devoid of meaning
+dexterity|n|براعة يدوية|manual dexterity
+digress|v|يستطرد|Let me digress for a moment.
+discern|v|يميّز / يدرك|discern the truth
+discreet|adj|متكتم / حصيف|Be discreet about it.
+disdain|n|ازدراء|with disdain
+dismantle|v|يفكك|dismantle the system
+disparity|n|تفاوت|income disparity
+dispel|v|يبدد|dispel myths
+disseminate|v|ينشر|disseminate information
+dissent|n|معارضة / خلاف|political dissent
+divergent|adj|متباعد / متباين|divergent views
+divulge|v|يفشي|divulge a secret
+dogmatic|adj|متعصب لرأيه|a dogmatic approach
+dormant|adj|خامد / كامن|a dormant volcano
+drawback|n|عيب / سلبية|the main drawback
+duplicity|n|ازدواجية / خداع|political duplicity
+dwindle|v|يتضاءل|dwindling resources
+eclectic|adj|انتقائي / متنوع|eclectic taste
+efficacy|n|فعالية|the efficacy of the drug
+emanate|v|ينبعث|Light emanated from the room.
+emancipate|v|يحرر|emancipate slaves
+embellish|v|يزيّن / يبالغ|embellish the story
+eminent|adj|بارز / مرموق|an eminent scientist
+empower|v|يمكّن|empower women
+encroach|v|يتعدى على|encroach on privacy
+endemic|adj|مستوطن|endemic corruption
+enigma|n|لغز|He remains an enigma.
+enlighten|v|ينير / يثقف|enlighten me
+entrenched|adj|راسخ|entrenched attitudes
+envision|v|يتصور|envision the future
+epitome|n|التجسيد / المثال الأعلى|the epitome of elegance
+eradicate|v|يستأصل|eradicate disease
+erratic|adj|متقلب / غير منتظم|erratic behavior
+escalation|n|تصعيد|military escalation
+espouse|v|يتبنى (فكرة)|espouse a cause
+evoke|v|يستحضر / يثير|evoke memories
+exacerbate|v|يفاقم|exacerbate tensions
+exemplary|adj|نموذجي / مثالي|exemplary behavior
+exempt|adj|معفى|exempt from tax
+exhilarating|adj|مبهج / منعش|an exhilarating ride
+exodus|n|نزوح جماعي|a mass exodus
+expedient|adj|ملائم / نفعي|politically expedient
+expertise|n|خبرة|technical expertise
+explicate|v|يشرح / يفسّر|explicate the text
+exquisite|adj|رائع / بديع|exquisite taste
+extraneous|adj|دخيل / غير ذي صلة|extraneous information
+fabricate|v|يلفّق / يصنّع|fabricate evidence
+facade|n|واجهة / مظهر زائف|a facade of calm
+fervent|adj|متّقد / حار|a fervent hope
+flagrant|adj|صارخ|a flagrant violation
+flourish|v|يزدهر|Business is flourishing.
+forfeit|v|يخسر / يتنازل عن|forfeit the match
+formidable|adj|هائل / مهيب|a formidable opponent
+forthcoming|adj|قادم / متعاون|the forthcoming election
+fragment|n|شظية / جزء|fragments of glass
+frantic|adj|محموم / مسعور|frantic search
+fruitful|adj|مثمر|a fruitful meeting
+galvanize|v|يحفّز / يستنهض|galvanize support
+gist|n|الفكرة العامة / الخلاصة|the gist of the story
+grievance|n|تظلّم / شكوى|a long list of grievances
+grim|adj|قاتم / متجهم|a grim future
+hallmark|n|سمة مميزة|the hallmark of quality
+harness|v|يسخّر|harness solar energy
+haven|n|ملاذ|a safe haven
+heed|v|يأخذ بـ / يصغي لـ|heed the warning
+heinous|adj|شنيع|a heinous crime
+hinder|v|يعيق|hinder progress
+holistic|adj|شمولي|a holistic approach
+hypocrisy|n|نفاق|political hypocrisy
+illicit|adj|غير مشروع|illicit drugs
+imbalance|n|خلل / عدم توازن|a trade imbalance
+impeccable|adj|لا تشوبه شائبة|impeccable manners
+imperative|n|ضرورة|a moral imperative
+implicit|adj|ضمني|implicit trust
+inadvertent|adj|غير مقصود|an inadvertent error
+incentive|n|حافز|tax incentives
+incite|v|يحرّض|incite violence
+inclination|n|ميل / نزعة|no inclination to work
+incumbent|adj|واجب على / حالي|It is incumbent on us to help.
+indigenous|adj|أصلي|indigenous plants
+induce|v|يحثّ|induce labor
+inept|adj|عديم الكفاءة|an inept manager
+infamous|adj|سيئ الصيت|an infamous criminal
+infer|v|يستنتج|What can we infer?
+influx|n|تدفق|an influx of tourists
+ingenious|adj|عبقري / بارع|an ingenious idea
+inhibit|v|يكبح|inhibit growth
+innocuous|adj|غير مؤذٍ|an innocuous question
+insatiable|adj|لا يشبع|an insatiable appetite
+instigate|v|يحرّض / يبادر بـ|instigate a riot
+integral|adj|أساسي / لا يتجزأ|an integral part
+interim|adj|مؤقت|an interim government
+intimidate|v|يخيف / يرهب|Don't let him intimidate you.
+invariably|adv|دائماً / بلا استثناء|He is invariably late.
+irrevocable|adj|لا رجعة فيه|an irrevocable decision
+juncture|n|منعطف / مرحلة حرجة|at this juncture
+kindle|v|يُشعل|kindle interest
+lament|v|يرثي / يتحسر|lament the loss
+latent|adj|كامن|latent talent
+laudable|adj|جدير بالثناء|a laudable goal
+lenient|adj|متساهل|a lenient judge
+liaison|n|تواصل / ارتباط|a liaison officer
+lucid|adj|واضح / صافي الذهن|a lucid explanation
+malicious|adj|خبيث / حاقد|malicious software
+mandate|n|تفويض / ولاية|a clear mandate
+meager|adj|ضئيل / هزيل|a meager salary
+mediocre|adj|متوسط المستوى / رديء|a mediocre performance
+menace|n|خطر / تهديد|a public menace
+mercenary|n|مرتزق|foreign mercenaries
+methodical|adj|منهجي|a methodical approach
+misconception|n|مفهوم خاطئ|a common misconception
+modest|adj|متواضع / معتدل|a modest increase
+monotonous|adj|رتيب|monotonous work
+mournful|adj|حزين / مفجوع|a mournful song
+negate|v|يُبطل / ينفي|negate the effect
+nostalgic|adj|حنيني|nostalgic memories
+nurture|n|التنشئة|nature and nurture
+oblivious|adj|غافل|oblivious to danger
+obscure|adj|غامض / مغمور|an obscure poet
+omen|n|فأل / نذير|a good omen
+onerous|adj|مرهق / ثقيل|an onerous task
+opaque|adj|معتم / غامض|opaque glass
+opulent|adj|فاخر / مترف|an opulent palace
+outrageous|adj|فاضح / شائن|outrageous prices
+outright|adv|تماماً / صراحة|reject it outright
+overt|adj|علني / ظاهر|overt hostility
+pacify|v|يهدّئ|pacify the crowd
+panacea|n|دواء لكل داء|There's no panacea.
+partisan|n|مناصر متحزب|a partisan of reform
+pending|adj|معلّق / قيد الانتظار|pending approval
+perpetual|adj|دائم / أبدي|perpetual motion
+perpetuate|v|يديم|perpetuate stereotypes
+pertinent|adj|وثيق الصلة|a pertinent question
+pivotal|adj|محوري|a pivotal role
+plight|n|محنة|the plight of refugees
+ponder|v|يتأمل / يفكر ملياً|ponder the question
+potent|adj|قوي / فعال|a potent drug
+precarious|adj|غير مستقر|a precarious position
+preclude|v|يحول دون|preclude any chance
+predicament|n|مأزق|a difficult predicament
+preeminent|adj|بارز / متفوق|the preeminent expert
+premature|adj|سابق لأوانه|a premature decision
+prerequisite|n|متطلب سابق|a prerequisite for the course
+prestigious|adj|مرموق|a prestigious university
+pretext|n|ذريعة|under the pretext of
+proficient|adj|متقن / بارع|proficient in English
+prohibit|v|يحظر|Smoking is prohibited.
+prolific|adj|غزير الإنتاج|a prolific writer
+prolong|v|يطيل|prolong life
+propagate|v|ينشر / يكاثر|propagate ideas
+prospective|adj|محتمل / مرتقب|prospective students
+provisional|adj|مؤقت|a provisional license
+proximity|n|قُرب|in close proximity
+quell|v|يُخمد|quell the riot
+rampant|adj|متفشٍّ|rampant inflation
+ramification|n|تبعة / عاقبة|serious ramifications
+ratio|n|نسبة|a ratio of 2 to 1
+recede|v|ينحسر|The flood waters receded.
+reciprocate|v|يبادل|reciprocate the favor
+reckless|adj|متهور|reckless driving
+rectify|v|يصحح|rectify the mistake
+refute|v|يدحض|refute the claim
+reminiscent|adj|مذكّر بـ|reminiscent of my childhood
+remnant|n|بقية / أثر|remnants of the past
+renounce|v|يتخلى عن|renounce violence
+repercussion|n|تداعيات|serious repercussions
+replenish|v|يجدد / يعيد ملء|replenish supplies
+reprimand|v|يوبّخ|He was reprimanded by his boss.
+repudiate|v|يرفض / يتبرأ من|repudiate the claim
+resurgence|n|عودة / انتعاش|a resurgence of interest
+retaliate|v|ينتقم / يرد بالمثل|retaliate against attacks
+retract|v|يتراجع عن|retract a statement
+revere|v|يُجلّ|revered by all
+rhetorical|adj|بلاغي|a rhetorical question
+rift|n|صدع / خلاف|a rift between friends
+rudimentary|adj|بدائي / أولي|rudimentary knowledge
+ruthless|adj|قاسٍ / لا يرحم|a ruthless dictator
+scant|adj|قليل / ضئيل|scant attention
+scrutinize|v|يدقق|scrutinize the details
+seminal|adj|مؤثر / تأسيسي|a seminal work
+sever|v|يقطع|sever ties
+shrewd|adj|داهية / حاذق|a shrewd negotiator
+simultaneous|adj|متزامن|simultaneous translation
+slander|n|افتراء / قذف|slander and lies
+solace|n|عزاء / سلوى|find solace in prayer
+staggering|adj|مذهل / مروّع|a staggering amount
+stagnant|adj|راكد|a stagnant economy
+stringent|adj|صارم|stringent rules
+subordinate|n|مرؤوس|his subordinates
+substantiate|v|يُثبت بالدليل|substantiate a claim
+succinct|adj|موجز ودقيق|a succinct summary
+supersede|v|يحل محل|The new law supersedes the old one.
+supplement|n|مكمّل / ملحق|a vitamin supplement
+surmount|v|يتغلب على|surmount obstacles
+symptomatic|adj|عَرَضي / دال على|symptomatic of a bigger problem
+taint|v|يلطّخ / يشوّه|tainted reputation
+tenacity|n|عناد / إصرار|tenacity and courage
+tenure|n|فترة ولاية / تثبيت وظيفي|during his tenure
+testament|n|شهادة / دليل|a testament to her skill
+thwart|v|يُحبط|thwart a plan
+tirade|n|خطبة غاضبة|a long tirade
+transient|adj|عابر / مؤقت|transient pain
+trepidation|n|رهبة|with trepidation
+turmoil|n|اضطراب|political turmoil
+unanimous|adj|بالإجماع|a unanimous decision
+undermine|v|يقوّض|undermine confidence
+unravel|v|يحل / يتفكك|unravel the mystery
+upheaval|n|اضطراب كبير / تحول عنيف|social upheaval
+utopia|n|المدينة الفاضلة|a vision of utopia
+vehement|adj|شديد / عنيف|vehement opposition
+verbatim|adv|حرفياً|quote it verbatim
+vicinity|n|جوار / محيط|in the vicinity
+vigilant|adj|يقظ|Stay vigilant.
+vindication|n|تبرئة / إثبات صحة|a vindication of his views
+virtue|n|فضيلة|patience is a virtue
+voracious|adj|نهم|a voracious reader
+whimsical|adj|غريب الأطوار / نزوي|a whimsical story
+wield|v|يمارس / يحمل|wield power
+## 4
+abject|adj|مُدقع / بائس|abject poverty
+abstruse|adj|غامض / عسير الفهم|an abstruse theory
+acerbic|adj|لاذع|acerbic wit
+adulation|n|تملق / إطراء مفرط|the adulation of fans
+affable|adj|ودود / دمث|an affable host
+alacrity|n|سرعة واستعداد|respond with alacrity
+anathema|n|شيء ممقوت|Violence is anathema to him.
+apocryphal|adj|مشكوك في صحته|an apocryphal story
+approbation|n|استحسان|the approbation of his peers
+arcane|adj|غامض / سري|arcane rules
+assuage|v|يخفف / يسكّن|assuage fears
+atrophy|v|يضمر / يضعف|Muscles atrophy without use.
+avuncular|adj|حنون كالعم|an avuncular manner
+bellicose|adj|عدواني / محب للحرب|bellicose speeches
+bombastic|adj|طنّان / منمق|bombastic language
+bucolic|adj|ريفي / رعوي|a bucolic scene
+burgeon|v|ينمو بسرعة|a burgeoning industry
+cajolery|n|ملاطفة / تملق|by cajolery and threats
+callous|adj|قاسي القلب|a callous remark
+castigate|v|يعاقب / يوبّخ بشدة|castigated by the press
+caustic|adj|لاذع / كاوٍ|caustic comments
+chicanery|n|احتيال / خداع|legal chicanery
+circumlocution|n|إطناب / مراوغة في الكلام|Avoid circumlocution.
+clemency|n|رأفة / عفو|appeal for clemency
+cognoscenti|n|أهل الخبرة / العارفون|the art cognoscenti
+complaisant|adj|متساهل / مجامل|a complaisant husband
+conflagration|n|حريق هائل|a global conflagration
+consummate|adj|بارع / كامل|a consummate professional
+contumacious|adj|متمرد / عاصٍ|a contumacious witness
+convivial|adj|مرح / ودي|a convivial atmosphere
+cupidity|n|جشع|driven by cupidity
+dearth|n|شُح|a dearth of talent
+desultory|adj|مشتت / بلا خطة|desultory conversation
+dilatory|adj|متباطئ / مماطل|dilatory tactics
+disingenuous|adj|مخادع / غير صادق|a disingenuous answer
+dissemble|v|يتظاهر / يخفي|He dissembled his anger.
+dogged|adj|مثابر / عنيد|dogged determination
+efficacious|adj|فعّال|an efficacious remedy
+effrontery|n|وقاحة / صفاقة|He had the effrontery to ask.
+emollient|adj|مهدّئ / ملطّف|an emollient tone
+encomium|n|مديح / ثناء|an encomium to the king
+enmity|n|عداوة|lasting enmity
+erstwhile|adj|سابق|his erstwhile friend
+eschew|v|يتجنب|eschew violence
+evanescent|adj|زائل / متلاشٍ|evanescent beauty
+exigent|adj|ملحّ / متطلب|exigent circumstances
+expunge|v|يمحو / يشطب|expunge the record
+fatuous|adj|أحمق / سخيف|a fatuous remark
+felicitous|adj|موفق / ملائم|a felicitous choice of words
+fractious|adj|مشاكس / متمرد|a fractious group
+gainsay|v|ينكر / يعارض|No one can gainsay his talent.
+grandiloquent|adj|طنّان / متفاخر الكلام|grandiloquent speeches
+harangue|v|يخطب بتأنيب|He harangued the crowd.
+iconoclast|n|محطم المعتقدات السائدة|an artistic iconoclast
+ignominious|adj|مخزٍ / مذل|an ignominious defeat
+impecunious|adj|معدم / مفلس|an impecunious student
+impervious|adj|منيع / لا يتأثر|impervious to criticism
+implacable|adj|عنيد / لا يُسترضى|an implacable enemy
+importune|v|يُلحّ في الطلب|importune for money
+inchoate|adj|بدائي / في طور التكوين|inchoate ideas
+indolent|adj|كسول / خامل|an indolent student
+ingratiate|v|يتزلف / يتقرب|ingratiate himself with the boss
+inimical|adj|معادٍ / ضار|inimical to progress
+insouciant|adj|لامبالٍ / غير مكترث|an insouciant attitude
+inveterate|adj|متأصل / مدمن|an inveterate liar
+invidious|adj|بغيض / مثير للحسد|an invidious position
+irreverent|adj|غير مُوقِّر / ساخر|irreverent humor
+licentious|adj|فاجر / متحلل|licentious behavior
+lionize|v|يُمجّد / يعامل كنجم|lionized by the media
+machination|n|مكيدة / مؤامرة|political machinations
+maverick|n|مستقل عن القطيع / متمرد|a political maverick
+mendacious|adj|كاذب|mendacious claims
+mercurial|adj|متقلب المزاج|a mercurial temper
+misanthrope|n|كاره البشر|a lonely misanthrope
+munificent|adj|سخي جداً|a munificent gift
+nascent|adj|ناشئ|a nascent industry
+noisome|adj|كريه / مؤذٍ|a noisome smell
+obdurate|adj|عنيد / متصلب|obdurate refusal
+obstreperous|adj|صاخب / مشاغب|obstreperous children
+officious|adj|متطفل / متدخل بإفراط|an officious clerk
+onerous|adj|شاق|onerous duties
+opprobrium|n|خزي / ازدراء عام|public opprobrium
+palpable|adj|ملموس / محسوس|palpable tension
+panegyric|n|مديح|a panegyric to the hero
+parsimony|n|بخل / تقتير|extreme parsimony
+pejorative|adj|ازدرائي / تحقيري|a pejorative term
+penchant|n|ميل قوي|a penchant for luxury
+penurious|adj|فقير / بخيل|a penurious life
+perfidious|adj|غادر / خائن|a perfidious ally
+peremptory|adj|قاطع / آمر|a peremptory tone
+plaudit|n|إشادة / تصفيق|won plaudits
+platitude|n|كلام مبتذل|empty platitudes
+plethora|n|كثرة مفرطة|a plethora of options
+precipitate|v|يعجّل بـ / يسبب|precipitate a crisis
+prescient|adj|متنبئ / بعيد النظر|a prescient warning
+probity|n|استقامة|financial probity
+prodigious|adj|هائل / مدهش|a prodigious talent
+profligate|adj|مسرف / مبذر|profligate spending
+promulgate|v|يُذيع / يُصدر|promulgate a new law
+propitious|adj|مواتٍ / ملائم|a propitious moment
+proscribe|v|يحظر|proscribed by law
+pugnacious|adj|مشاكس / ميال للقتال|a pugnacious attitude
+punctilious|adj|دقيق جداً في الشكليات|punctilious about details
+quixotic|adj|خيالي / مثالي غير عملي|a quixotic quest
+rapacious|adj|جشع / مفترس|rapacious landlords
+recondite|adj|غامض / عويص|recondite subjects
+redolent|adj|عابق / مُذكّر بـ|redolent of the past
+replete|adj|ممتلئ / زاخر|replete with errors
+reprobate|n|فاسق / فاسد|an old reprobate
+sanctimonious|adj|متظاهر بالتقوى|a sanctimonious tone
+sardonic|adj|ساخر بمرارة|a sardonic smile
+scurrilous|adj|بذيء / مُشهّر|scurrilous rumors
+sedulous|adj|مثابر / دؤوب|sedulous attention
+spurious|adj|زائف / باطل|spurious claims
+squalid|adj|قذر / حقير|squalid conditions
+stolid|adj|بليد المشاعر / رزين|a stolid expression
+strident|adj|حاد / صاخب|strident criticism
+supercilious|adj|متعالٍ / متكبر|a supercilious smile
+sycophant|n|متملق|surrounded by sycophants
+taciturn|adj|قليل الكلام|a taciturn man
+temerity|n|تهور / جرأة وقحة|He had the temerity to argue.
+tenuous|adj|واهٍ / ضعيف|a tenuous link
+torpid|adj|خامل / متبلد|torpid in the heat
+tractable|adj|طيّع / سهل الانقياد|a tractable problem
+turgid|adj|منتفخ / طنّان|turgid prose
+unctuous|adj|متملق بإفراط|an unctuous salesman
+untenable|adj|لا يمكن الدفاع عنه|an untenable position
+vapid|adj|تافه / باهت|vapid conversation
+venal|adj|مرتشٍ / فاسد|venal officials
+veracity|n|صدق / دقة|doubt the veracity of the report
+vicarious|adj|بالنيابة / عن طريق الآخرين|vicarious pleasure
+vilify|v|يشوّه سمعة|vilified in the press
+vitriolic|adj|لاذع جداً|a vitriolic attack
+vociferous|adj|صاخب / مُلحّ|vociferous critics
+wanton|adj|طائش / متعمد بلا سبب|wanton destruction

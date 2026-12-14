@@ -1,0 +1,615 @@
+# general
+## 1
+achieve|v|يحقق / ينجز|She worked hard to achieve her goals.
+admit|v|يعترف / يقر|He admitted that he was wrong.
+afford|v|يستطيع تحمل التكلفة|We can't afford a new car this year.
+amazing|adj|مذهل|The view from the top was amazing.
+announce|v|يعلن|They announced their engagement yesterday.
+annoy|v|يزعج|His loud music annoys the neighbors.
+apparent|adj|واضح / ظاهر|There was no apparent reason for the delay.
+appreciate|v|يقدّر / يثمّن|I really appreciate your help.
+approach|n|نهج / أسلوب|We need a new approach to this problem.
+argue|v|يتجادل / يحتج|They always argue about money.
+arrange|v|يرتب / ينظم|Can you arrange a meeting for Monday?
+attempt|n|محاولة|It was his third attempt to pass the test.
+attitude|n|موقف / سلوك|She has a positive attitude towards work.
+attract|v|يجذب|The festival attracts thousands of visitors.
+available|adj|متاح / متوفر|Is this room available tonight?
+avoid|v|يتجنب|Try to avoid eating late at night.
+aware|adj|مدرك / على علم|Are you aware of the risks?
+basis|n|أساس|Trust is the basis of any relationship.
+behave|v|يتصرف|The children behaved very well today.
+belong|v|ينتمي / يخص|This bag belongs to my sister.
+benefit|n|فائدة / منفعة|Exercise has many health benefits.
+bother|v|يضايق / يكلف نفسه|Sorry to bother you, but can I ask something?
+brief|adj|موجز / قصير|He gave a brief explanation.
+brilliant|adj|رائع / لامع|That's a brilliant idea!
+capable|adj|قادر / كفء|She is capable of running the team.
+cause|v|يسبب|Smoking can cause serious diseases.
+challenge|n|تحدٍّ|Learning a language is a real challenge.
+claim|v|يدّعي / يطالب|He claims that he saw a ghost.
+clue|n|دليل / مفتاح لغز|The police found an important clue.
+compare|v|يقارن|Don't compare yourself to others.
+complain|v|يشتكي|She complained about the cold food.
+concern|n|قلق / اهتمام|Safety is our main concern.
+confident|adj|واثق|He felt confident before the interview.
+confuse|v|يربك / يخلط|These instructions confuse me.
+consider|v|يفكر في / يعتبر|Have you considered moving abroad?
+constant|adj|مستمر / ثابت|The baby needs constant attention.
+contain|v|يحتوي على|This drink contains a lot of sugar.
+convince|v|يقنع|I convinced him to come with us.
+crowd|n|حشد / جمهور|A huge crowd gathered in the square.
+current|adj|حالي / جارٍ|What is your current address?
+deal with|phr|يتعامل مع|She knows how to deal with difficult people.
+decrease|v|يتناقص / يقلل|Prices decreased last month.
+definitely|adv|بالتأكيد|I will definitely call you tomorrow.
+deliver|v|يسلّم / يوصل|They deliver pizza until midnight.
+demand|n|طلب / مطالبة|There is a high demand for nurses.
+deny|v|ينكر / يرفض|He denied taking the money.
+deserve|v|يستحق|You deserve a break after all that work.
+desire|n|رغبة|She had a strong desire to travel.
+despite|prep|على الرغم من|We went out despite the rain.
+detail|n|تفصيل|Please send me the details by email.
+determine|v|يحدد / يقرر|Your effort determines your success.
+develop|v|يطوّر / ينمو|The company developed a new app.
+disappear|v|يختفي|The sun disappeared behind the clouds.
+discover|v|يكتشف|Scientists discovered a new species.
+distance|n|مسافة|What is the distance between the two cities?
+effort|n|جهد|Learning takes time and effort.
+encourage|v|يشجع|My parents encouraged me to study.
+entire|adj|كامل / بأكمله|I spent the entire day reading.
+essential|adj|ضروري / أساسي|Water is essential for life.
+eventually|adv|في النهاية / أخيراً|He eventually found a job.
+evidence|n|دليل / إثبات|There is no evidence that he did it.
+exact|adj|دقيق / بالضبط|What is the exact time?
+expect|v|يتوقع|I didn't expect to see you here.
+experience|n|خبرة / تجربة|She has ten years of experience.
+explore|v|يستكشف|We explored the old town on foot.
+express|v|يعبّر عن|It's hard to express my feelings.
+failure|n|فشل|Failure is part of learning.
+familiar|adj|مألوف|His face looks familiar.
+feature|n|ميزة / خاصية|This phone has some great features.
+force|v|يجبر|Nobody forced you to come.
+former|adj|سابق|He is a former football player.
+fortune|n|ثروة / حظ|He made a fortune in real estate.
+frequent|adj|متكرر|She is a frequent visitor here.
+gain|v|يكسب / يحصل على|He gained a lot of experience abroad.
+generous|adj|كريم / سخي|Thank you for your generous gift.
+genuine|adj|حقيقي / صادق|She showed genuine interest in my work.
+goal|n|هدف|My goal is to speak English fluently.
+gradually|adv|تدريجياً|The weather gradually improved.
+guarantee|v|يضمن|We guarantee delivery within 24 hours.
+handle|v|يتعامل مع / يدير|Can you handle this situation alone?
+habit|n|عادة|Reading every day is a good habit.
+huge|adj|ضخم / هائل|They live in a huge house.
+ignore|v|يتجاهل|Don't ignore the warning signs.
+immediately|adv|فوراً|Please call me immediately.
+improve|v|يحسّن / يتحسن|I want to improve my English.
+include|v|يتضمن / يشمل|The price includes breakfast.
+increase|v|يزداد / يزيد|The population increased rapidly.
+indeed|adv|حقاً / بالفعل|It was indeed a great day.
+influence|n|تأثير|Parents have a big influence on children.
+inform|v|يُبلغ / يُعلم|Please inform us of any changes.
+instead|adv|بدلاً من ذلك|Let's walk instead of taking the bus.
+intend|v|ينوي|I intend to finish this by Friday.
+issue|n|قضية / مسألة|Climate change is a global issue.
+judge|v|يحكم على|Don't judge people by their looks.
+lack|n|نقص / افتقار|The project failed due to lack of money.
+likely|adj|مرجّح / محتمل|It is likely to rain this afternoon.
+limit|n|حد|There is a limit to my patience.
+manage|v|يتمكن من / يدير|I managed to finish on time.
+mention|v|يذكر|He didn't mention his illness.
+mistake|n|خطأ|Everyone makes mistakes.
+moreover|adv|علاوة على ذلك|The hotel was cheap; moreover, it was clean.
+necessary|adj|ضروري|Is it necessary to book in advance?
+nervous|adj|متوتر|I always get nervous before exams.
+notice|v|يلاحظ|Did you notice anything strange?
+obvious|adj|واضح / بديهي|The answer is obvious.
+occur|v|يحدث / يقع|The accident occurred at night.
+opportunity|n|فرصة|This is a great opportunity for you.
+opposite|adj|مقابل / عكسي|They live on the opposite side of the street.
+ordinary|adj|عادي|It was just an ordinary day.
+particular|adj|معيّن / خاص|Is there a particular reason?
+patient|adj|صبور|Be patient; it takes time.
+permit|v|يسمح|Smoking is not permitted here.
+persuade|v|يقنع|She persuaded me to join the club.
+possess|v|يمتلك|He possesses great talent.
+predict|v|يتنبأ|It's hard to predict the future.
+prefer|v|يفضّل|I prefer tea to coffee.
+prepare|v|يُعِدّ / يستعد|We prepared for the trip all week.
+pretend|v|يتظاهر|He pretended to be asleep.
+prevent|v|يمنع / يحول دون|Washing hands prevents disease.
+previous|adj|سابق|In my previous job, I worked nights.
+probably|adv|على الأرجح|He will probably be late.
+proper|adj|مناسب / لائق|You need proper shoes for hiking.
+protect|v|يحمي|Sunscreen protects your skin.
+prove|v|يُثبت|Can you prove it?
+purpose|n|غرض / هدف|What is the purpose of your visit?
+quality|n|جودة|The quality of the food was excellent.
+quantity|n|كمية|We need a large quantity of water.
+realize|v|يدرك|I didn't realize it was so late.
+reasonable|adj|معقول|The price seems reasonable.
+recognize|v|يتعرف على|I didn't recognize you with glasses.
+recommend|v|يوصي / ينصح بـ|Can you recommend a good restaurant?
+reduce|v|يقلل / يخفض|We must reduce our expenses.
+refuse|v|يرفض|He refused to answer the question.
+regret|v|يندم|I regret not studying harder.
+regular|adj|منتظم|Regular exercise keeps you healthy.
+relationship|n|علاقة|They have a close relationship.
+rely on|phr|يعتمد على|You can always rely on me.
+remain|v|يبقى / يظل|Please remain seated.
+remind|v|يذكّر|Remind me to call my mother.
+remove|v|يزيل|Please remove your shoes.
+replace|v|يستبدل|We need to replace the old windows.
+require|v|يتطلب|This job requires patience.
+respect|n|احترام|Treat everyone with respect.
+responsible|adj|مسؤول|Who is responsible for this mess?
+result|n|نتيجة|The results will be ready tomorrow.
+reveal|v|يكشف|She revealed her secret to me.
+rough|adj|خشن / تقريبي|Give me a rough idea of the cost.
+search|v|يبحث|They searched everywhere for the keys.
+secure|adj|آمن|Keep your passport in a secure place.
+seek|v|يسعى / يطلب|He is seeking advice from a lawyer.
+seldom|adv|نادراً|We seldom eat out.
+separate|adj|منفصل|They sleep in separate rooms.
+serious|adj|جاد / خطير|This is a serious problem.
+similar|adj|مشابه|Our ideas are very similar.
+situation|n|موقف / وضع|It was a difficult situation.
+solve|v|يحل|Can you solve this puzzle?
+source|n|مصدر|The sun is a source of energy.
+specific|adj|محدد|Can you be more specific?
+spread|v|ينتشر / ينشر|The news spread quickly.
+standard|n|معيار / مستوى|The hotel has high standards.
+struggle|v|يكافح / يعاني|He struggled to find a job.
+succeed|v|ينجح|If you try hard, you will succeed.
+sudden|adj|مفاجئ|There was a sudden change in the weather.
+suggest|v|يقترح|I suggest we leave early.
+suitable|adj|مناسب|This film is not suitable for children.
+supply|n|إمداد / مخزون|We have a good supply of food.
+support|v|يدعم|My family always supports me.
+suppose|v|يفترض|I suppose you're right.
+surround|v|يحيط|The house is surrounded by trees.
+survive|v|ينجو / يبقى على قيد الحياة|Few people survived the crash.
+tend|v|يميل إلى|I tend to wake up early.
+therefore|adv|لذلك|He was ill; therefore, he stayed home.
+threat|n|تهديد|Pollution is a threat to wildlife.
+tiny|adj|صغير جداً|They live in a tiny apartment.
+trust|v|يثق|I trust you completely.
+typical|adj|نموذجي / معتاد|This is a typical summer day.
+unless|conj|ما لم / إلا إذا|We'll go unless it rains.
+urgent|adj|عاجل|I have an urgent message for you.
+value|n|قيمة|The value of the house has increased.
+various|adj|متنوع / مختلف|We discussed various topics.
+whereas|conj|بينما|He likes tea, whereas she likes coffee.
+whole|adj|كامل|I ate the whole cake.
+willing|adj|مستعد / راغب|Are you willing to help?
+worth|adj|يستحق / يساوي|The museum is worth visiting.
+## 2
+abandon|v|يتخلى عن / يهجر|They had to abandon the car in the snow.
+absolute|adj|مطلق / تام|I have absolute trust in her.
+abstract|adj|مجرد|Love is an abstract concept.
+accelerate|v|يسرّع|The car accelerated suddenly.
+accompany|v|يرافق|Children must be accompanied by an adult.
+accomplish|v|ينجز|We accomplished a lot today.
+accurate|adj|دقيق|The report is accurate and clear.
+acknowledge|v|يعترف بـ / يقر|He acknowledged his mistake.
+acquire|v|يكتسب / يحصل على|She acquired new skills at work.
+adequate|adj|كافٍ / ملائم|The room has adequate space.
+adjust|v|يعدّل / يتكيف|It took time to adjust to the new job.
+advocate|v|يدعو إلى / يؤيد|He advocates for equal rights.
+allocate|v|يخصص|We allocated money for training.
+alter|v|يغيّر / يعدّل|The plans were altered at the last minute.
+alternative|n|بديل|Is there an alternative to this plan?
+ambiguous|adj|غامض / ملتبس|His answer was ambiguous.
+anticipate|v|يتوقع / يترقب|We anticipate a large crowd.
+apparently|adv|على ما يبدو|Apparently, he left the company.
+arise|v|ينشأ / يظهر|Problems may arise later.
+aspect|n|جانب|We discussed every aspect of the plan.
+assess|v|يقيّم|Teachers assess students regularly.
+assume|v|يفترض|Don't assume that everyone agrees.
+assure|v|يؤكد / يطمئن|I assure you it's safe.
+attain|v|يبلغ / يحقق|She attained her dream of becoming a doctor.
+authentic|adj|أصيل / حقيقي|This restaurant serves authentic Italian food.
+bias|n|تحيز|The report shows a clear bias.
+burden|n|عبء|I don't want to be a burden to you.
+capacity|n|سعة / قدرة|The stadium has a capacity of 50,000.
+cease|v|يتوقف / يكف|The company ceased operations last year.
+chaos|n|فوضى|The city was in chaos after the storm.
+circumstance|n|ظرف|Under no circumstances should you open it.
+clarify|v|يوضّح|Could you clarify what you mean?
+coincidence|n|صدفة|What a coincidence to meet you here!
+collapse|v|ينهار|The bridge collapsed during the earthquake.
+commitment|n|التزام|Marriage is a lifelong commitment.
+compensate|v|يعوّض|Nothing can compensate for his loss.
+compile|v|يجمع / يصنّف|She compiled a list of names.
+comprehensive|adj|شامل|We offer comprehensive insurance.
+conceal|v|يخفي|He tried to conceal his anger.
+concept|n|مفهوم|The concept is easy to understand.
+conclude|v|يستنتج / يختتم|We concluded that the plan would work.
+conduct|v|يجري / يدير|They conducted a survey of customers.
+confirm|v|يؤكد|Please confirm your booking.
+conflict|n|صراع / نزاع|The conflict lasted for years.
+consequence|n|عاقبة / نتيجة|Every action has consequences.
+considerable|adj|كبير / معتبر|It cost a considerable amount of money.
+consistent|adj|ثابت / متسق|You need to be consistent in your practice.
+constitute|v|يشكّل|Women constitute half of the workforce.
+contemporary|adj|معاصر|She loves contemporary art.
+contradict|v|يناقض|His actions contradict his words.
+contribute|v|يساهم|Everyone contributed to the project.
+controversial|adj|مثير للجدل|It was a controversial decision.
+convey|v|ينقل / يوصل|Words cannot convey my gratitude.
+crucial|adj|حاسم / بالغ الأهمية|This is a crucial moment.
+curious|adj|فضولي|Children are naturally curious.
+decline|v|ينخفض / يرفض بأدب|Sales declined last quarter.
+dedicate|v|يكرّس|She dedicated her life to helping others.
+deliberately|adv|عمداً|He deliberately broke the window.
+demonstrate|v|يبرهن / يعرض|Let me demonstrate how it works.
+derive|v|يستمد / يشتق|Many English words derive from Latin.
+designate|v|يعيّن / يخصص|This area is designated for parking.
+deteriorate|v|يتدهور|His health deteriorated quickly.
+devote|v|يكرّس|He devotes his weekends to his family.
+dilemma|n|معضلة|I'm facing a real dilemma.
+diminish|v|يتضاءل / يقلل|The pain gradually diminished.
+discipline|n|انضباط|Success requires discipline.
+distinct|adj|متميز / واضح|There is a distinct difference between them.
+distinguish|v|يميّز|Can you distinguish between the twins?
+diverse|adj|متنوع|The city has a diverse population.
+dominate|v|يهيمن|One company dominates the market.
+dramatic|adj|مثير / جذري|There was a dramatic increase in prices.
+durable|adj|متين / يدوم|These boots are very durable.
+eager|adj|متلهف / حريص|The students were eager to learn.
+efficient|adj|كفء / فعال|This machine is very efficient.
+elaborate|adj|مفصل / متقن|They made elaborate plans.
+eliminate|v|يزيل / يقضي على|We must eliminate all errors.
+emerge|v|يظهر / يبرز|New problems emerged during the test.
+emphasize|v|يؤكد / يشدد على|He emphasized the importance of safety.
+enable|v|يمكّن|The app enables users to pay online.
+enhance|v|يعزز / يحسّن|Good lighting enhances the room.
+enormous|adj|هائل|They spent an enormous amount of money.
+ensure|v|يضمن / يتأكد|Please ensure the door is locked.
+equivalent|adj|مكافئ / معادل|One dollar is equivalent to 3.75 riyals.
+establish|v|يؤسس|The company was established in 1990.
+evaluate|v|يقيّم|We need to evaluate the results.
+evident|adj|واضح / جلي|It was evident that she was tired.
+evolve|v|يتطور|Languages evolve over time.
+exaggerate|v|يبالغ|Don't exaggerate; it wasn't that bad.
+exceed|v|يتجاوز|The cost exceeded our budget.
+exclude|v|يستبعد|The price excludes tax.
+exhibit|v|يعرض / يُظهر|The museum exhibits ancient coins.
+expand|v|يتوسع|The business expanded rapidly.
+explicit|adj|صريح / واضح|He gave explicit instructions.
+exploit|v|يستغل|Some companies exploit their workers.
+extend|v|يمدد / يمتد|They extended the deadline by a week.
+extract|v|يستخرج|Oil is extracted from the ground.
+facilitate|v|يسهّل|Technology facilitates communication.
+feasible|adj|ممكن / قابل للتنفيذ|Is the plan feasible?
+flexible|adj|مرن|I have flexible working hours.
+fluctuate|v|يتقلب|Prices fluctuate from day to day.
+fundamental|adj|أساسي / جوهري|Freedom is a fundamental right.
+generate|v|يولّد|The wind farm generates electricity.
+grasp|v|يستوعب / يمسك|It took me a while to grasp the idea.
+hesitate|v|يتردد|Don't hesitate to ask questions.
+highlight|v|يسلط الضوء على|The report highlights several problems.
+hostile|adj|عدائي|The crowd was hostile.
+identical|adj|متطابق|The two pictures look identical.
+illustrate|v|يوضّح / يصوّر|Let me illustrate with an example.
+imply|v|يُلمّح / يتضمن|What are you implying?
+impose|v|يفرض|The government imposed new taxes.
+incentive|n|حافز|Bonuses are an incentive to work harder.
+incident|n|حادثة|The police are investigating the incident.
+indicate|v|يشير إلى|Studies indicate a link between sleep and health.
+inevitable|adj|حتمي|Change is inevitable.
+inherit|v|يرث|She inherited a house from her grandmother.
+initial|adj|أولي|My initial reaction was surprise.
+innovative|adj|مبتكر|They developed an innovative solution.
+insight|n|بصيرة / فهم عميق|The book gives insight into Arab history.
+insist|v|يصر|He insisted on paying the bill.
+inspire|v|يُلهم|Her story inspired millions.
+integrate|v|يدمج|The new system integrates with our software.
+intense|adj|شديد / مكثف|The heat was intense.
+interpret|v|يفسّر / يترجم شفهياً|How do you interpret this poem?
+interrupt|v|يقاطع|Sorry to interrupt, but I have a question.
+investigate|v|يحقق في|Police are investigating the crime.
+justify|v|يبرر|How can you justify such behavior?
+maintain|v|يحافظ على / يصون|It's important to maintain a healthy weight.
+merely|adv|مجرد / فقط|It was merely a suggestion.
+minimize|v|يقلل إلى الحد الأدنى|We must minimize the risks.
+modify|v|يعدّل|You can modify the settings.
+motive|n|دافع|What was the motive for the crime?
+mutual|adj|متبادل|They have mutual respect.
+neglect|v|يهمل|Don't neglect your health.
+nevertheless|adv|ومع ذلك|It was raining; nevertheless, we went out.
+notion|n|فكرة / مفهوم|I have no notion of what he means.
+objective|n|هدف|Our main objective is growth.
+obstacle|n|عقبة|Fear is the biggest obstacle to success.
+obtain|v|يحصل على|You must obtain a visa first.
+outcome|n|نتيجة / حصيلة|We are waiting for the outcome.
+overcome|v|يتغلب على|She overcame many difficulties.
+overwhelm|v|يغمر / يربك|I was overwhelmed by the work.
+perceive|v|يدرك / يرى|How do others perceive you?
+persist|v|يستمر / يثابر|If the pain persists, see a doctor.
+perspective|n|منظور / وجهة نظر|Try to see it from my perspective.
+phenomenon|n|ظاهرة|Rainbows are a natural phenomenon.
+potential|n|إمكانات|She has great potential.
+precise|adj|دقيق|Give me the precise figures.
+preliminary|adj|تمهيدي / أولي|These are only preliminary results.
+presume|v|يفترض / يظن|I presume you are the new teacher.
+prior|adj|سابق|No prior experience is required.
+priority|n|أولوية|Safety is our top priority.
+proceed|v|يمضي قدماً|Please proceed to gate 5.
+prominent|adj|بارز|He is a prominent writer.
+prompt|adj|سريع / فوري|Thank you for your prompt reply.
+pursue|v|يسعى وراء / يلاحق|She is pursuing a career in law.
+radical|adj|جذري|We need radical changes.
+random|adj|عشوائي|The winners were chosen at random.
+reinforce|v|يعزز / يقوي|Practice reinforces learning.
+reluctant|adj|متردد / غير راغب|He was reluctant to leave.
+remarkable|adj|ملحوظ / رائع|She made remarkable progress.
+resemble|v|يشبه|She resembles her mother.
+resist|v|يقاوم|I couldn't resist the chocolate.
+resolve|v|يحل / يعزم|They resolved the dispute peacefully.
+restore|v|يعيد / يرمم|They restored the old building.
+restrict|v|يقيّد|Access is restricted to staff.
+retain|v|يحتفظ بـ|The town has retained its charm.
+rigid|adj|صارم / جامد|The rules are too rigid.
+scope|n|نطاق|That's beyond the scope of this report.
+sequence|n|تسلسل|Put the events in the correct sequence.
+severe|adj|شديد / قاسٍ|There was severe damage to the house.
+significant|adj|مهم / كبير|There's a significant difference.
+simulate|v|يحاكي|The game simulates real driving.
+sophisticated|adj|متطور / راقٍ|They use sophisticated equipment.
+spontaneous|adj|عفوي|It was a spontaneous decision.
+stable|adj|مستقر|His condition is stable.
+substantial|adj|كبير / جوهري|She earns a substantial salary.
+subtle|adj|خفي / دقيق|There is a subtle difference.
+sufficient|adj|كافٍ|We have sufficient time.
+sustain|v|يحافظ على / يدعم|It's hard to sustain this pace.
+temporary|adj|مؤقت|This is only a temporary solution.
+thorough|adj|شامل / دقيق|They did a thorough investigation.
+tolerate|v|يتحمل / يتسامح مع|I can't tolerate rudeness.
+transform|v|يحوّل|The internet transformed our lives.
+trigger|v|يُطلق / يسبب|Stress can trigger headaches.
+ultimate|adj|نهائي / أقصى|Our ultimate goal is peace.
+undergo|v|يخضع لـ|He will undergo surgery next week.
+underlying|adj|كامن / أساسي|What is the underlying cause?
+undertake|v|يتولى / يضطلع بـ|She undertook the task willingly.
+unique|adj|فريد|Each person is unique.
+valid|adj|صالح / سارٍ|Your ticket is valid for one month.
+vary|v|يتفاوت / يختلف|Prices vary from shop to shop.
+vast|adj|شاسع / واسع|The desert is vast.
+visible|adj|مرئي|The stars are visible tonight.
+vital|adj|حيوي / ضروري|Sleep is vital for health.
+widespread|adj|واسع الانتشار|There is widespread support for the plan.
+yield|v|يُنتج / يستسلم|The research yielded useful results.
+## 3
+abolish|v|يُلغي|Slavery was abolished in the 19th century.
+abrupt|adj|مفاجئ / فظ|The meeting came to an abrupt end.
+abundant|adj|وفير|The region has abundant natural resources.
+accumulate|v|يتراكم / يجمع|Dust accumulated on the shelves.
+adverse|adj|ضار / معاكس|The drug has no adverse effects.
+aesthetic|adj|جمالي|The building has great aesthetic appeal.
+affluent|adj|ثري / ميسور|They live in an affluent neighborhood.
+aggravate|v|يفاقم|Stress can aggravate the illness.
+albeit|conj|وإن كان|He agreed, albeit reluctantly.
+alleviate|v|يخفف|The medicine alleviated the pain.
+ample|adj|وافر / كافٍ|There is ample evidence.
+analogy|n|تشبيه / قياس|He drew an analogy between the heart and a pump.
+apprehensive|adj|قلق / متوجس|She felt apprehensive about the trip.
+arbitrary|adj|اعتباطي / تعسفي|The decision seemed arbitrary.
+articulate|v|يعبّر بوضوح|She articulated her ideas clearly.
+ascertain|v|يتحقق من|We need to ascertain the facts.
+assertion|n|تأكيد / زعم|His assertion was not supported by evidence.
+attribute|v|ينسب إلى|He attributes his success to hard work.
+avert|v|يتفادى / يدرأ|They averted a disaster.
+benevolent|adj|خيّر / محسن|He was a benevolent leader.
+blatant|adj|صارخ / فاضح|That was a blatant lie.
+brevity|n|إيجاز|Brevity is the soul of wit.
+candid|adj|صريح|Let me be candid with you.
+catastrophe|n|كارثة|The flood was a catastrophe.
+coherent|adj|متماسك / منطقي|He couldn't give a coherent answer.
+commence|v|يبدأ|The ceremony will commence at noon.
+compelling|adj|مقنع / قوي|She made a compelling argument.
+complacent|adj|راضٍ عن نفسه / متهاون|We can't afford to be complacent.
+comply|v|يمتثل|All staff must comply with the rules.
+concise|adj|موجز ومركّز|Keep your answers concise.
+consensus|n|إجماع|There is no consensus on this issue.
+constrain|v|يقيّد|We are constrained by a small budget.
+contemplate|v|يتأمل / يفكر ملياً|He contemplated leaving his job.
+conversely|adv|على العكس|Conversely, some prices went up.
+credible|adj|موثوق / معقول|We need credible evidence.
+cumbersome|adj|مرهق / ثقيل|The process is slow and cumbersome.
+daunting|adj|مخيف / شاق|Starting a business is a daunting task.
+deem|v|يعتبر / يرى|The plan was deemed too risky.
+deficiency|n|نقص / قصور|Vitamin deficiency can cause illness.
+depict|v|يصوّر|The painting depicts a desert scene.
+deplete|v|يستنزف|We are depleting the earth's resources.
+deter|v|يردع|High fines deter people from speeding.
+detrimental|adj|ضار|Smoking is detrimental to health.
+deviate|v|ينحرف عن|Don't deviate from the plan.
+diligent|adj|مجتهد / دؤوب|She is a diligent student.
+discrepancy|n|تناقض / تباين|There is a discrepancy in the figures.
+disrupt|v|يعطّل / يربك|The strike disrupted flights.
+dubious|adj|مشكوك فيه|His story sounds dubious.
+elicit|v|يستخرج / يستدعي|The question elicited a strong response.
+eloquent|adj|بليغ / فصيح|He gave an eloquent speech.
+elusive|adj|بعيد المنال / مراوغ|Success remained elusive.
+embrace|v|يحتضن / يتبنى|The company embraced new technology.
+endeavor|n|مسعى / محاولة|We wish you success in your endeavors.
+endorse|v|يؤيد / يصادق على|The plan was endorsed by the board.
+entail|v|يستلزم|What does the job entail?
+enumerate|v|يعدّد|He enumerated the reasons.
+exemplify|v|يجسّد / يمثّل|This building exemplifies modern design.
+exhaustive|adj|شامل / مستفيض|They made an exhaustive search.
+explicitly|adv|صراحةً|The law explicitly forbids it.
+fallacy|n|مغالطة|It's a fallacy that money brings happiness.
+feasibility|n|جدوى|We did a feasibility study.
+fluctuation|n|تقلب|Price fluctuations are normal.
+foster|v|يعزز / يرعى|We want to foster a love of reading.
+futile|adj|عقيم / لا جدوى منه|All our efforts were futile.
+hinder|v|يعيق|Bad weather hindered the search.
+hypothetical|adj|افتراضي|Let's consider a hypothetical situation.
+impartial|adj|محايد / نزيه|A judge must be impartial.
+impede|v|يعرقل|Heavy traffic impeded our progress.
+imperative|adj|حتمي / ضروري جداً|It is imperative that we act now.
+inadvertently|adv|عن غير قصد|I inadvertently deleted the file.
+incessant|adj|متواصل / لا ينقطع|The incessant noise kept me awake.
+incidentally|adv|بالمناسبة|Incidentally, have you seen Ali?
+incorporate|v|يدمج / يتضمن|We incorporated your ideas into the plan.
+indispensable|adj|لا غنى عنه|A phone is indispensable today.
+inherent|adj|متأصل / كامن|There are risks inherent in any business.
+initiate|v|يبادر / يبدأ|Who initiated the conversation?
+innate|adj|فطري|Children have an innate ability to learn languages.
+intricate|adj|معقد / دقيق التفاصيل|The carpet has an intricate pattern.
+intrinsic|adj|جوهري / ذاتي|The ring has little intrinsic value.
+invaluable|adj|لا يقدر بثمن|Your advice was invaluable.
+jeopardize|v|يعرّض للخطر|Don't jeopardize your future.
+legitimate|adj|مشروع / قانوني|That's a legitimate question.
+lucrative|adj|مربح|It's a lucrative business.
+meticulous|adj|دقيق جداً / متأنٍّ|He is meticulous about details.
+mitigate|v|يخفف من حدة|Trees mitigate the effects of pollution.
+negligible|adj|ضئيل / لا يُذكر|The difference is negligible.
+notorious|adj|سيئ السمعة|The area is notorious for crime.
+novel|adj|جديد / مبتكر|That's a novel idea.
+nuance|n|فرق دقيق|He understands the nuances of the language.
+obsolete|adj|عفا عليه الزمن|This technology is now obsolete.
+paradox|n|مفارقة / تناقض ظاهري|It's a paradox that the more you learn, the less you know.
+paramount|adj|ذو أهمية قصوى|Safety is paramount.
+pervasive|adj|متغلغل / منتشر|The smell was pervasive.
+plausible|adj|معقول / مقبول|His excuse sounded plausible.
+pragmatic|adj|عملي / براغماتي|We need a pragmatic approach.
+precede|v|يسبق|A storm preceded the flood.
+predominantly|adv|في الغالب|The town is predominantly Muslim.
+prevalent|adj|سائد / منتشر|The disease is prevalent in hot climates.
+profound|adj|عميق|The book had a profound effect on me.
+proliferation|n|انتشار سريع / تكاثر|the proliferation of smartphones
+prudent|adj|حكيم / حصيف|It would be prudent to save money.
+reconcile|v|يوفق بين / يصالح|It's hard to reconcile work and family.
+redundant|adj|زائد عن الحاجة|Remove the redundant words.
+refrain|v|يمتنع عن|Please refrain from smoking.
+reiterate|v|يكرر / يعيد التأكيد|Let me reiterate my main point.
+relentless|adj|لا هوادة فيه|The relentless heat was exhausting.
+render|v|يجعل / يقدم|The accident rendered him unable to walk.
+resilient|adj|مرن / سريع التعافي|Children are often very resilient.
+rigorous|adj|صارم / دقيق|The tests are rigorous.
+scrutiny|n|تمحيص / تدقيق|The plan is under close scrutiny.
+skeptical|adj|متشكك|I'm skeptical about his claims.
+spurious|adj|زائف|The argument is based on spurious data.
+subsequent|adj|لاحق|Subsequent events proved him right.
+superficial|adj|سطحي|He has only a superficial knowledge.
+susceptible|adj|عرضة لـ / سريع التأثر|Children are susceptible to colds.
+tangible|adj|ملموس|We need tangible results.
+tedious|adj|ممل / مضجر|The work is tedious.
+tentative|adj|مبدئي / مؤقت|We made tentative plans.
+thrive|v|يزدهر|The business is thriving.
+trivial|adj|تافه / بسيط|Don't worry about trivial things.
+unprecedented|adj|غير مسبوق|The crisis is unprecedented.
+versatile|adj|متعدد الاستخدامات|He is a versatile actor.
+viable|adj|قابل للحياة / للتطبيق|Is this a viable option?
+vigorous|adj|نشيط / قوي|Do vigorous exercise three times a week.
+volatile|adj|متقلب|The market is very volatile.
+vulnerable|adj|ضعيف / عرضة للأذى|The elderly are vulnerable in winter.
+warrant|v|يبرر / يستدعي|The situation warrants concern.
+## 4
+abate|v|يهدأ / يخف|The storm finally abated.
+aberration|n|انحراف عن المألوف|His bad behavior was an aberration.
+acquiesce|v|يذعن / يرضخ|She acquiesced to their demands.
+acrimonious|adj|حاد / مرير|They had an acrimonious divorce.
+admonish|v|يوبخ برفق / ينصح|The teacher admonished the students.
+alacrity|n|حماسة / سرعة واستعداد|She accepted the offer with alacrity.
+ambivalent|adj|متضارب المشاعر|I feel ambivalent about the move.
+ameliorate|v|يحسّن|Efforts to ameliorate poverty
+anachronism|n|مفارقة تاريخية|The sword is an anachronism in modern war.
+antithesis|n|نقيض|Love is the antithesis of hate.
+apathy|n|لامبالاة|Voter apathy is a serious problem.
+arduous|adj|شاق / مضنٍ|It was an arduous journey.
+assiduous|adj|مثابر / مجتهد|She was assiduous in her studies.
+audacious|adj|جريء / متهور|It was an audacious plan.
+austere|adj|متقشف / صارم|They lived an austere life.
+banal|adj|مبتذل / تافه|The film was full of banal dialogue.
+bolster|v|يدعم / يعزز|The news bolstered his confidence.
+cacophony|n|نشاز / ضجيج متنافر|a cacophony of car horns
+capricious|adj|متقلب المزاج|The weather here is capricious.
+circumvent|v|يتحايل على|They found a way to circumvent the rules.
+cogent|adj|مقنع / قوي الحجة|She presented a cogent argument.
+conundrum|n|لغز / معضلة|It's a conundrum with no easy answer.
+copious|adj|غزير / وفير|She took copious notes.
+corroborate|v|يؤيد / يثبت|The witness corroborated his story.
+debilitate|v|يُضعف / يُنهك|The disease debilitated him.
+deference|n|احترام / إذعان|He bowed in deference to the king.
+deleterious|adj|ضار / مؤذٍ|the deleterious effects of pollution
+demure|adj|محتشم / وقور|She gave a demure smile.
+denigrate|v|يحط من قدر|Don't denigrate other people's work.
+diatribe|n|هجوم لاذع|He launched into a diatribe against the media.
+dichotomy|n|ثنائية / انقسام|the dichotomy between theory and practice
+didactic|adj|تعليمي / وعظي|The film is too didactic.
+disparate|adj|متباين / مختلف كلياً|They come from disparate backgrounds.
+ebullient|adj|متحمس / مفعم بالحيوية|She was in an ebullient mood.
+egregious|adj|فادح / صارخ|an egregious error
+enervate|v|يُضعف / يُوهن|The heat enervated us.
+ephemeral|adj|عابر / سريع الزوال|Fame is often ephemeral.
+equanimity|n|رباطة جأش|She accepted the news with equanimity.
+esoteric|adj|غامض / مقصور على فئة|esoteric knowledge
+exacerbate|v|يفاقم|The drug may exacerbate the symptoms.
+exculpate|v|يبرّئ|The evidence exculpated him.
+expedite|v|يعجّل / يسرّع|We will expedite your order.
+extol|v|يمتدح / يُشيد بـ|He extolled the virtues of hard work.
+facetious|adj|مازح في غير موضعه|Stop being facetious; this is serious.
+fastidious|adj|صعب الإرضاء / دقيق|He is fastidious about cleanliness.
+fortuitous|adj|بالصدفة / حسن الحظ|Our meeting was fortuitous.
+garrulous|adj|ثرثار|a garrulous old man
+gregarious|adj|اجتماعي / يحب الصحبة|She is outgoing and gregarious.
+hackneyed|adj|مبتذل من كثرة الاستعمال|a hackneyed phrase
+hubris|n|غطرسة / غرور مفرط|His hubris led to his downfall.
+idiosyncrasy|n|خصوصية / طبع غريب|Everyone has their idiosyncrasies.
+impetuous|adj|متهور / مندفع|an impetuous decision
+incongruous|adj|متنافر / غير منسجم|The modern building looks incongruous here.
+indefatigable|adj|لا يكل ولا يمل|an indefatigable worker
+ineffable|adj|لا يوصف|ineffable joy
+inexorable|adj|حتمي / لا يُردّ|the inexorable march of time
+insidious|adj|خبيث / متسلل خفية|Diabetes is an insidious disease.
+intransigent|adj|متعنت / عنيد|Both sides remained intransigent.
+inundate|v|يغمر / يُغرق|We were inundated with calls.
+juxtapose|v|يضع جنباً إلى جنب|The exhibition juxtaposes old and new art.
+laconic|adj|مقتضب الكلام|He gave a laconic reply.
+lethargic|adj|خامل / كسول|I feel lethargic in the heat.
+loquacious|adj|كثير الكلام|She became loquacious after coffee.
+magnanimous|adj|شهم / كريم النفس|He was magnanimous in victory.
+malleable|adj|طيّع / قابل للتشكيل|Gold is a malleable metal.
+mollify|v|يسترضي / يهدّئ|He tried to mollify his angry boss.
+mundane|adj|عادي / دنيوي ممل|mundane daily tasks
+myriad|n|عدد لا يحصى|a myriad of stars
+nefarious|adj|شرير / آثم|nefarious activities
+obfuscate|v|يعتّم / يشوش|Politicians often obfuscate the truth.
+obsequious|adj|متملق / مفرط في الطاعة|an obsequious waiter
+ostensibly|adv|ظاهرياً|He was ostensibly there to help.
+ostentatious|adj|متباهٍ / مبهرج|an ostentatious display of wealth
+paucity|n|ندرة / قلة|a paucity of information
+perfunctory|adj|روتيني / بلا اهتمام|He gave a perfunctory nod.
+pernicious|adj|مؤذٍ / خبيث|the pernicious influence of drugs
+perspicacious|adj|ثاقب البصيرة|a perspicacious observer
+placate|v|يسترضي / يهدّئ|They tried to placate the protesters.
+pragmatism|n|البراغماتية / النزعة العملية|His pragmatism helped the company survive.
+precarious|adj|محفوف بالمخاطر / غير مستقر|a precarious situation
+proclivity|n|ميل / نزعة|a proclivity for risk-taking
+propensity|n|ميل / نزوع|a propensity to exaggerate
+quandary|n|حيرة / ورطة|I'm in a quandary about what to do.
+quintessential|adj|نموذجي / مثالي|the quintessential English gentleman
+recalcitrant|adj|متمرد / عنيد|a recalcitrant child
+rescind|v|يلغي / يبطل|The company rescinded the offer.
+reticent|adj|كتوم / متحفظ|He is reticent about his private life.
+sagacious|adj|حكيم / ذو فطنة|a sagacious leader
+salient|adj|بارز / أهم|the salient points of the report
+sanguine|adj|متفائل|She is sanguine about the future.
+scrupulous|adj|حريص / ذو ضمير|scrupulous attention to detail
+sporadic|adj|متقطع / متفرق|sporadic fighting
+stoic|adj|صبور / رابط الجأش|He remained stoic despite the pain.
+superfluous|adj|زائد / لا لزوم له|Remove superfluous details.
+surreptitious|adj|خفي / سري|a surreptitious glance
+tenacious|adj|مثابر / متشبث|a tenacious fighter
+trepidation|n|خوف / وجل|with some trepidation
+ubiquitous|adj|موجود في كل مكان|Smartphones are ubiquitous.
+unequivocal|adj|قاطع / لا لبس فيه|an unequivocal answer
+vacillate|v|يتذبذب / يتردد|He vacillated between two options.
+venerable|adj|جليل / موقّر|a venerable institution
+vindicate|v|يبرّئ / يُثبت صحة|The results vindicated our decision.
+zealous|adj|متحمس / غيور|a zealous supporter

@@ -1,0 +1,580 @@
+# general (2)
+## 1
+absence|n|غياب|Nobody noticed his absence.
+accent|n|لهجة / نبرة|She speaks with a British accent.
+accidentally|adv|بالصدفة / عن غير قصد|I accidentally broke the glass.
+accuse|v|يتهم|Don't accuse me of lying.
+adapt|v|يتكيف|Animals adapt to their environment.
+addition|n|إضافة|In addition, we offer free delivery.
+admire|v|يُعجب بـ|I admire your courage.
+advantage|n|ميزة|Speaking English is a big advantage.
+adventure|n|مغامرة|Our trip was a real adventure.
+afterwards|adv|بعد ذلك|We had dinner and went home afterwards.
+aim|n|هدف|The aim of the course is to improve speaking.
+alarm|n|إنذار / منبه|Set your alarm for 6 a.m.
+alike|adv|على حد سواء|Adults and children alike love it.
+amount|n|كمية / مبلغ|a large amount of money
+ancient|adj|قديم / عتيق|ancient history
+anniversary|n|ذكرى سنوية|our wedding anniversary
+apologize|v|يعتذر|I apologize for the delay.
+appearance|n|مظهر / ظهور|Don't judge by appearance.
+approve|v|يوافق / يقر|My parents approved of my choice.
+approximately|adv|تقريباً|approximately 100 people
+arrival|n|وصول|the arrival of the train
+ashamed|adj|خجِل|I'm ashamed of what I said.
+aspect|n|جانب|every aspect of life
+assist|v|يساعد|Can I assist you?
+atmosphere|n|جو / غلاف جوي|a friendly atmosphere
+attach|v|يرفق / يربط|I attached the file to the email.
+attend|v|يحضر|Over 500 people attended.
+author|n|كاتب|a well-known author
+average|adj|متوسط|the average age
+award|n|جائزة|He won an award.
+background|n|خلفية|She comes from a poor background.
+balance|n|توازن / رصيد|work-life balance
+behavior|n|سلوك|His behavior was unacceptable.
+beneath|prep|تحت / أسفل|beneath the surface
+besides|adv|بالإضافة إلى ذلك|Besides, it's too late.
+beyond|prep|ما وراء / أبعد من|beyond my control
+blame|v|يلوم|Don't blame me!
+bond|n|رابطة|a strong bond between them
+boundary|n|حد / حدود|Set clear boundaries.
+breath|n|نَفَس|Take a deep breath.
+budget|v|يضع ميزانية|We need to budget carefully.
+calculate|v|يحسب|Calculate the total cost.
+campaign|n|حملة|an advertising campaign
+celebration|n|احتفال|a birthday celebration
+certain|adj|متأكد / معيّن|I'm certain he'll come.
+chance|n|فرصة / احتمال|There's a chance of rain.
+character|n|شخصية / طابع|She has a strong character.
+cheat|v|يغش|He cheated in the exam.
+choice|n|اختيار|You made the right choice.
+collect|v|يجمع|He collects stamps.
+combine|v|يجمع / يدمج|Combine the eggs and flour.
+comfort|n|راحة / مواساة|Her words gave me comfort.
+comment|n|تعليق|Do you have any comments?
+communicate|v|يتواصل|We communicate by email.
+competition|n|مسابقة|She won the competition.
+complete|v|يُكمل|Complete the form.
+condition|n|حالة / شرط|The car is in good condition.
+connection|n|اتصال / صلة|There's no connection between them.
+consist of|phr|يتكون من|The team consists of five people.
+contact|v|يتواصل مع|Contact us for more information.
+continue|v|يستمر|Please continue.
+contrast|n|تباين|In contrast, the north is cold.
+control|v|يتحكم|Control your temper.
+convenient|adj|مناسب|a convenient time
+conversation|n|محادثة|We had a long conversation.
+correct|adj|صحيح|That's the correct answer.
+create|v|يخلق / ينشئ|Create a new account.
+creative|adj|مبدع|She's very creative.
+crisis|n|أزمة|an economic crisis
+critical|adj|ناقد / حرج|a critical moment
+damage|n|ضرر|The storm caused damage.
+debate|n|نقاش / مناظرة|a debate on education
+decade|n|عقد (عشر سنوات)|over the last decade
+defend|v|يدافع|He defended his friend.
+degree|n|درجة|to some degree
+describe|v|يصف|Describe the man you saw.
+design|n|تصميم|a modern design
+destroy|v|يدمّر|The fire destroyed the house.
+difference|n|فرق|What's the difference?
+direction|n|اتجاه|in the wrong direction
+disagree|v|يختلف في الرأي|I disagree with you.
+discuss|v|يناقش|Let's discuss it tomorrow.
+divide|v|يقسّم|Divide the cake into eight pieces.
+doubt|n|شك|There's no doubt about it.
+dream|n|حلم|My dream is to travel the world.
+economy|n|اقتصاد|the global economy
+educate|v|يعلّم / يثقف|We must educate the public.
+effect|n|تأثير|the effect of stress
+elderly|adj|مسن|an elderly woman
+embarrass|v|يحرج|Don't embarrass me.
+enable|v|يمكّن|This enables us to save time.
+encounter|v|يواجه / يصادف|We encountered some problems.
+equipment|n|معدات|sports equipment
+escape|v|يهرب|The prisoner escaped.
+establish|v|يؤسس|establish a business
+estimate|v|يقدّر|We estimate the cost at $500.
+event|n|حدث / فعالية|a sporting event
+exist|v|يوجد|Do ghosts exist?
+expand|v|يوسّع|expand the business
+explanation|n|تفسير / شرح|a clear explanation
+extra|adj|إضافي|extra time
+extremely|adv|للغاية|extremely hot
+fact|n|حقيقة|It's a fact.
+fair|adj|عادل|That's not fair!
+faith|n|إيمان / ثقة|faith in God
+fame|n|شهرة|He found fame and fortune.
+fault|n|خطأ / ذنب|It's not my fault.
+favor|n|معروف / خدمة|Can you do me a favor?
+financial|adj|مالي|financial problems
+flexible|adj|مرن|a flexible schedule
+focus|v|يركّز|Focus on your goals.
+fold|v|يطوي|Fold the paper in half.
+formal|adj|رسمي|formal clothes
+fortunately|adv|لحسن الحظ|Fortunately, nobody was hurt.
+freedom|n|حرية|freedom of speech
+frighten|v|يخيف|The noise frightened the baby.
+function|n|وظيفة|What is the function of this button?
+fund|n|صندوق / تمويل|a charity fund
+general|adj|عام|in general
+gesture|n|إيماءة / لفتة|a kind gesture
+govern|v|يحكم|govern the country
+grab|v|يمسك بقوة|He grabbed my arm.
+grant|v|يمنح|They granted him a visa.
+guess|v|يخمّن|Guess what happened!
+guilt|n|شعور بالذنب|a feeling of guilt
+harm|n|ضرر / أذى|It won't do any harm.
+hide|v|يختبئ / يخفي|Where did you hide the key?
+hire|v|يستأجر|We hired a car.
+honor|n|شرف|It's an honor to meet you.
+host|n|مضيف|the host of the party
+identify|v|يحدد / يتعرف على|Can you identify the man?
+image|n|صورة|the company's image
+imagine|v|يتخيل|Imagine a world without war.
+impact|n|أثر|a big impact on my life
+impress|v|يُبهر / يترك انطباعاً|I was impressed by his work.
+independent|adj|مستقل|an independent country
+individual|n|فرد|every individual
+industry|n|صناعة|the oil industry
+injure|v|يصيب / يجرح|He was injured in the accident.
+instance|n|مثال / حالة|for instance
+instruction|n|تعليمات|Follow the instructions.
+insurance|n|تأمين|car insurance
+intelligent|adj|ذكي|an intelligent student
+interrupt|v|يقاطع|Don't interrupt me.
+invent|v|يخترع|Who invented the telephone?
+invite|v|يدعو|We invited 50 guests.
+involve|v|يشمل / يتضمن|The job involves travel.
+journey|n|رحلة|a long journey
+justice|n|عدالة|justice for all
+level|n|مستوى|an advanced level
+lifestyle|n|نمط حياة|a busy lifestyle
+loss|n|خسارة / فقدان|weight loss
+loyalty|n|ولاء|customer loyalty
+majority|n|غالبية|the majority of people
+manner|n|طريقة / أسلوب|in a friendly manner
+material|n|مادة|building materials
+memory|n|ذاكرة / ذكرى|happy memories
+message|n|رسالة|Leave a message.
+military|adj|عسكري|military service
+mind|v|يمانع|Do you mind if I sit here?
+modern|adj|حديث|modern technology
+moment|n|لحظة|Wait a moment.
+nation|n|أمة / دولة|the whole nation
+nature|n|طبيعة|human nature
+negative|adj|سلبي|a negative attitude
+normal|adj|طبيعي|It's normal to feel nervous.
+object|n|شيء / غرض|a strange object
+offer|v|يعرض|They offered me a job.
+official|adj|رسمي|the official language
+opinion|n|رأي|In my opinion, it's wrong.
+oppose|v|يعارض|Many people oppose the plan.
+option|n|خيار|We have no other option.
+original|adj|أصلي|the original version
+pace|n|وتيرة / سرعة|at a slow pace
+participate|v|يشارك|Everyone participated in the game.
+perform|v|يؤدي|The band performed well.
+period|n|فترة|a short period of time
+permanent|adj|دائم|a permanent job
+personality|n|شخصية|a strong personality
+physical|adj|جسدي / مادي|physical exercise
+pleasure|n|متعة / سرور|It's a pleasure to help.
+positive|adj|إيجابي|a positive attitude
+possibility|n|احتمال|There's a possibility of rain.
+practical|adj|عملي|a practical solution
+praise|v|يمدح|The teacher praised her work.
+presence|n|حضور / وجود|Your presence is required.
+pressure|n|ضغط|under pressure
+pride|n|فخر / كبرياء|She takes pride in her work.
+principle|n|مبدأ|a man of principle
+private|adj|خاص|private life
+process|n|عملية|a long process
+progress|n|تقدّم|You've made great progress.
+promise|v|يَعِد|I promise to call you.
+properly|adv|بشكل صحيح|Do it properly.
+property|n|ممتلكات / عقار|private property
+public|adj|عام|public transport
+quit|v|يترك / يقلع عن|He quit smoking.
+range|n|نطاق / تشكيلة|a wide range of products
+rare|adj|نادر|a rare disease
+react|v|يتفاعل / يرد|How did he react?
+reality|n|الواقع|in reality
+reason|n|سبب|for no reason
+recent|adj|حديث / أخير|recent news
+record|v|يسجّل|record a video
+reflect|v|يعكس / يتأمل|The water reflected the sky.
+region|n|منطقة|the Eastern Region
+relate|v|يرتبط / يتعلق|I can relate to that.
+release|v|يطلق / يُفرج عن|The film was released last week.
+relief|n|ارتياح|What a relief!
+religious|adj|ديني|religious holidays
+repair|v|يصلح|repair the car
+reply|v|يرد|Please reply soon.
+represent|v|يمثّل|He represents our company.
+reputation|n|سمعة|a good reputation
+request|n|طلب|a special request
+rescue|v|ينقذ|They rescued the child.
+reserve|v|يحجز|reserve a table
+resource|n|مورد|natural resources
+response|n|استجابة / رد|a quick response
+rest|n|راحة / الباقي|Take a rest.
+reward|n|مكافأة|a reward for good work
+risk|n|خطر / مجازفة|It's not worth the risk.
+role|n|دور|She played an important role.
+rumor|n|إشاعة|Don't believe rumors.
+safety|n|سلامة|safety first
+satisfy|v|يُرضي|satisfy customers
+scared|adj|خائف|I'm scared of the dark.
+scene|n|مشهد / موقع|the scene of the crime
+security|n|أمن|airport security
+select|v|يختار|Select one answer.
+sense|n|حس / معنى|a sense of humor
+share|v|يشارك|Share your ideas.
+shortage|n|نقص|a water shortage
+sight|n|بصر / منظر|a beautiful sight
+sign|v|يوقّع|Sign here, please.
+silence|n|صمت|There was a long silence.
+skill|n|مهارة|language skills
+solution|n|حل|We found a solution.
+species|n|نوع|rare species
+spirit|n|روح|team spirit
+state|n|حالة / ولاية|in a bad state
+stranger|n|غريب|Don't talk to strangers.
+strength|n|قوة|physical strength
+strict|adj|صارم|a strict teacher
+structure|n|بنية / هيكل|the structure of a sentence
+success|n|نجاح|the key to success
+summary|n|ملخص|Write a summary.
+surface|n|سطح|the surface of the moon
+survey|n|استطلاع|a customer survey
+suspect|v|يشك في|I suspect he is lying.
+system|n|نظام|the education system
+task|n|مهمة|a difficult task
+technique|n|تقنية / أسلوب|a new technique
+tension|n|توتر|tension between the two countries
+thought|n|فكرة / تفكير|a nice thought
+tough|adj|صعب / قوي|a tough decision
+trend|n|اتجاه / موضة|the latest trends
+twice|adv|مرتين|twice a week
+unfortunately|adv|للأسف|Unfortunately, I can't come.
+universal|adj|عالمي / شامل|a universal language
+victory|n|نصر|a great victory
+violence|n|عنف|violence on TV
+volume|n|حجم / مستوى الصوت|Turn down the volume.
+warn|v|يحذّر|I warned you!
+weapon|n|سلاح|nuclear weapons
+wonder|v|يتساءل|I wonder where he is.
+youth|n|شباب|in my youth
+## 2
+abundance|n|وفرة|an abundance of food
+accessible|adj|سهل الوصول إليه|The museum is accessible by metro.
+accountable|adj|مسؤول / خاضع للمساءلة|Leaders must be accountable.
+accustomed|adj|معتاد|I'm accustomed to the heat.
+adhere|v|يلتزم بـ / يلتصق|adhere to the rules
+adjacent|adj|مجاور|the adjacent room
+admission|n|دخول / اعتراف|free admission
+adopt|v|يتبنى|adopt a new strategy
+advent|n|ظهور / مجيء|the advent of the internet
+adversity|n|محنة / شدة|courage in the face of adversity
+affirm|v|يؤكد|He affirmed his support.
+agenda|n|جدول أعمال|What's on the agenda?
+aggregate|n|مجموع / إجمالي|in aggregate
+alien|adj|غريب / أجنبي|an alien culture
+allegedly|adv|حسب الادعاء|He allegedly stole the car.
+alliance|n|تحالف|a military alliance
+allowance|n|بدل / مصروف|a travel allowance
+ally|n|حليف|a close ally
+amid|prep|وسط / في خضم|amid the chaos
+amplify|v|يضخّم|amplify the sound
+analogous|adj|مماثل / مشابه|analogous situations
+annual|adj|سنوي|an annual report
+appeal|v|يروق لـ / يناشد|The idea appeals to me.
+appliance|n|جهاز|electrical appliances
+applicable|adj|قابل للتطبيق|not applicable
+appoint|v|يعيّن|He was appointed director.
+appraisal|n|تقييم|a performance appraisal
+appropriate|adj|ملائم|appropriate clothing
+arguably|adv|يمكن القول إن|arguably the best player
+array|n|مجموعة / تشكيلة|a wide array of options
+ascend|v|يصعد|ascend the mountain
+aspiration|n|طموح|career aspirations
+assemble|v|يجمّع / يتجمع|assemble the furniture
+assert|v|يؤكد / يجزم|He asserted his innocence.
+asset|n|ميزة / أصل|She's an asset to the team.
+assign|v|يكلّف / يخصص|assign tasks
+assumption|n|افتراض|a wrong assumption
+attain|v|يحقق|attain a goal
+attendance|n|حضور|Attendance is compulsory.
+autonomy|n|استقلالية|personal autonomy
+awareness|n|وعي|raise awareness
+backlash|n|رد فعل عنيف|a public backlash
+barrier|n|حاجز / عائق|language barrier
+bizarre|adj|غريب جداً|a bizarre story
+boost|v|يعزز / يرفع|boost confidence
+breakthrough|n|اختراق / إنجاز كبير|a medical breakthrough
+bulk|n|الجزء الأكبر|the bulk of the work
+bury|v|يدفن|bury the dead
+bypass|v|يتجاوز / يلتف|bypass the city center
+cater|v|يلبّي / يزوّد بالطعام|cater for all tastes
+caution|n|حذر|Proceed with caution.
+characterize|v|يميّز / يصف|characterized by heat
+chronic|adj|مزمن|a chronic problem
+cite|v|يستشهد بـ|cite an example
+civil|adj|مدني|civil rights
+classify|v|يصنّف|classify the data
+cluster|n|عنقود / مجموعة|a cluster of houses
+coherent|adj|مترابط|a coherent plan
+collaborate|v|يتعاون|collaborate on a project
+commodity|n|سلعة|Oil is a valuable commodity.
+compatible|adj|متوافق|compatible with Android
+compel|v|يجبر|I felt compelled to help.
+competent|adj|كفء|a competent doctor
+complement|v|يكمّل|The colors complement each other.
+component|n|مكوّن|key components
+compound|v|يفاقم|compound the problem
+comprise|v|يتألف من|The team comprises ten members.
+compromise|n|حل وسط / تسوية|reach a compromise
+conceive|v|يتصور / يحمل|conceive an idea
+concession|n|تنازل|make concessions
+condemn|v|يدين|condemn violence
+confer|v|يمنح / يتشاور|confer a degree
+confront|v|يواجه|confront the problem
+consecutive|adj|متتالٍ|three consecutive days
+consent|n|موافقة|without consent
+conserve|v|يحافظ / يوفّر|conserve energy
+constraint|n|قيد|time constraints
+consult|v|يستشير|consult a doctor
+contend|v|يتنافس / يجادل|contend with problems
+context|n|سياق|in this context
+contrary|adj|مخالف / عكس|on the contrary
+convention|n|عرف / مؤتمر|social conventions
+cope|v|يتأقلم / يتعامل|cope with stress
+core|n|جوهر / صميم|the core of the problem
+counterpart|n|نظير|his Saudi counterpart
+criterion|n|معيار|selection criteria
+cultivate|v|يزرع / ينمّي|cultivate good habits
+cumulative|adj|تراكمي|cumulative effect
+dedicated|adj|مخلص / مكرس|a dedicated teacher
+default|n|افتراضي / تخلف عن السداد|the default setting
+defer|v|يؤجل|defer payment
+deficit|n|عجز|a budget deficit
+define|v|يعرّف|define the word
+delegate|v|يفوّض|delegate tasks
+deliberate|adj|متعمد|a deliberate act
+denote|v|يدل على|The red color denotes danger.
+deprive|v|يحرم|deprived of sleep
+descend|v|ينزل|descend the stairs
+despise|v|يحتقر|I despise liars.
+detect|v|يكتشف / يرصد|detect a problem
+devise|v|يبتكر / يدبّر|devise a plan
+differentiate|v|يميّز|differentiate between them
+dimension|n|بُعد|a new dimension
+disclose|v|يكشف / يفصح|disclose information
+discourage|v|يثبّط|Don't discourage him.
+discrete|adj|منفصل / متمايز|discrete stages
+dispose of|phr|يتخلص من|dispose of waste
+dispute|n|نزاع|a border dispute
+distort|v|يشوّه / يحرّف|distort the facts
+diverse|adj|متنوع|diverse opinions
+domain|n|مجال / نطاق|public domain
+domestic|adj|محلي / منزلي|domestic flights
+draft|n|مسودة|the first draft
+drastic|adj|جذري / عنيف|drastic measures
+dynamic|adj|ديناميكي / نشيط|a dynamic team
+elite|adj|نخبوي|an elite school
+embark|v|يشرع / يركب|embark on a journey
+encompass|v|يشمل|encompass many fields
+endorse|v|يؤيد|endorse a candidate
+endure|v|يتحمل / يدوم|endure pain
+enforce|v|يطبّق|enforce the law
+enrich|v|يُثري|enrich your vocabulary
+entity|n|كيان|a legal entity
+entitle|v|يخوّل / يمنح الحق|You're entitled to a refund.
+envisage|v|يتصور|envisage the future
+erode|v|يتآكل|erode trust
+escalate|v|يتصاعد|The conflict escalated.
+ethical|adj|أخلاقي|ethical issues
+exceptional|adj|استثنائي|exceptional talent
+exclusive|adj|حصري|an exclusive interview
+exert|v|يبذل / يمارس|exert pressure
+exposure|n|تعرّض|exposure to the sun
+facet|n|جانب / وجه|every facet of life
+fierce|adj|شرس / شديد|fierce competition
+finite|adj|محدود|finite resources
+flaw|n|عيب|a serious flaw
+format|n|تنسيق / شكل|in digital format
+foundation|n|أساس / مؤسسة|a strong foundation
+framework|n|إطار عمل|a legal framework
+gauge|v|يقيس / يقدّر|gauge public opinion
+generic|adj|عام / غير مسجل|generic medicine
+genuine|adj|أصلي / صادق|genuine leather
+gloomy|adj|كئيب / قاتم|a gloomy day
+grant|n|منحة|a research grant
+guideline|n|مبدأ توجيهي|follow the guidelines
+halt|v|يوقف|halt production
+hazard|n|خطر|a health hazard
+hence|adv|لذلك / ومن ثم|hence the name
+heritage|n|تراث|national heritage
+hierarchy|n|تسلسل هرمي|the company hierarchy
+hostage|n|رهينة|They took hostages.
+ideology|n|أيديولوجيا|political ideology
+ignorance|n|جهل|ignorance of the law
+immense|adj|هائل|immense pressure
+imminent|adj|وشيك|an imminent danger
+implement|v|ينفّذ|implement a plan
+implication|n|تبعة / دلالة|the implications of the decision
+incline|v|يميل|I'm inclined to agree.
+inclusive|adj|شامل / جامع|an inclusive society
+incompatible|adj|غير متوافق|incompatible with the system
+induce|v|يحث / يسبب|induce sleep
+inflict|v|يُلحق (ضرراً)|inflict damage
+infrastructure|n|بنية تحتية|transport infrastructure
+input|n|مدخلات / مساهمة|Thanks for your input.
+inquiry|n|استفسار / تحقيق|a public inquiry
+instinct|n|غريزة|follow your instinct
+institution|n|مؤسسة|financial institutions
+intact|adj|سليم / كما هو|The building remained intact.
+intermediate|adj|متوسط|intermediate level
+intervene|v|يتدخل|The police intervened.
+intimate|adj|حميم / وثيق|an intimate friend
+intuition|n|حدس|trust your intuition
+invoke|v|يستحضر / يستدعي|invoke a law
+isolate|v|يعزل|isolate the patient
+landmark|n|معلم بارز|a famous landmark
+lapse|n|هفوة / انقضاء|a memory lapse
+latter|adj|الأخير (من اثنين)|the latter option
+layer|n|طبقة|the ozone layer
+legacy|n|إرث|his legacy
+liable|adj|عرضة لـ / مسؤول قانونياً|liable to change
+linger|v|يبقى / يتلكأ|The smell lingered.
+literally|adv|حرفياً|literally translated
+log|v|يسجّل|log in
+loophole|n|ثغرة|a legal loophole
+magnitude|n|حجم / ضخامة|the magnitude of the problem
+mandatory|adj|إلزامي|mandatory training
+manipulate|v|يتلاعب|manipulate people
+manifest|v|يتجلى / يُظهر|The symptoms manifest later.
+margin|n|هامش|a narrow margin
+mechanism|n|آلية|a defense mechanism
+mediate|v|يتوسط|mediate a dispute
+milestone|n|علامة فارقة|an important milestone
+mobilize|v|يحشد|mobilize support
+momentum|n|زخم|gain momentum
+monitor|v|يراقب|monitor progress
+moral|adj|أخلاقي|moral values
+myth|n|خرافة / أسطورة|It's a myth.
+neutral|adj|محايد|a neutral country
+nonetheless|adv|ومع ذلك|It was hard; nonetheless, we finished.
+norm|n|معيار / قاعدة|the norm
+notable|adj|بارز / جدير بالذكر|a notable exception
+notify|v|يُخطر|notify the police
+nurture|v|يرعى / ينمّي|nurture talent
+offset|v|يعوّض|offset the cost
+ongoing|adj|مستمر / جارٍ|an ongoing project
+onset|n|بداية|the onset of winter
+optimal|adj|أمثل|optimal performance
+orientation|n|توجه / تعريف|orientation week
+outline|n|مخطط عام|an outline of the plan
+output|n|ناتج / إنتاج|daily output
+overall|adj|إجمالي / عام|the overall cost
+overlap|v|يتداخل|The two courses overlap.
+oversee|v|يشرف على|oversee the project
+paradigm|n|نموذج|a new paradigm
+parallel|adj|موازٍ|parallel lines
+parameter|n|معيار / حد|within these parameters
+passive|adj|سلبي / مبني للمجهول|a passive role
+peculiar|adj|غريب / خاص|a peculiar smell
+penalty|n|عقوبة / ركلة جزاء|a heavy penalty
+persistent|adj|مثابر / متواصل|a persistent cough
+pinpoint|v|يحدد بدقة|pinpoint the problem
+pose|v|يشكّل / يطرح|pose a threat
+practitioner|n|ممارس|a medical practitioner
+precede|v|يسبق|precede the meeting
+predecessor|n|سلف / سابق|his predecessor
+prestige|n|هيبة / مكانة|social prestige
+prevail|v|يسود / ينتصر|Justice will prevail.
+proportion|n|نسبة|a large proportion
+prospect|n|احتمال / آفاق|job prospects
+protocol|n|بروتوكول|security protocol
+provoke|v|يستفز / يثير|provoke a reaction
+publicity|n|دعاية|bad publicity
+qualify|v|يتأهل|qualify for the final
+query|n|استفسار|a customer query
+rational|adj|عقلاني|a rational decision
+readily|adv|بسهولة / عن طيب خاطر|readily available
+realm|n|عالم / مجال|in the realm of science
+rebel|v|يتمرد|rebel against authority
+recipient|n|مستلم|the recipient of the award
+reckon|v|يعتقد / يحسب|I reckon he's right.
+recur|v|يتكرر|The problem recurred.
+refine|v|يصقل / يكرر|refine your skills
+regime|n|نظام حكم|a military regime
+rehearse|v|يتدرب على|rehearse a speech
+reinstate|v|يعيد إلى منصبه|He was reinstated.
+reject|v|يرفض|reject an offer
+relevant|adj|ذو صلة|relevant experience
+reliance|n|اعتماد|reliance on oil
+remedy|n|علاج / حل|a home remedy
+renew|v|يجدد|renew a passport
+repel|v|يصد|repel insects
+residue|n|بقايا|chemical residue
+resilience|n|مرونة / صمود|emotional resilience
+retrieve|v|يسترجع|retrieve data
+revise|v|يراجع / يعدّل|revise the plan
+revive|v|يُحيي / ينعش|revive the economy
+rigorous|adj|صارم|rigorous testing
+robust|adj|قوي / متين|a robust system
+rotate|v|يدور / يتناوب|rotate shifts
+scenario|n|سيناريو|the worst-case scenario
+segment|n|شريحة / جزء|a market segment
+shed|v|يتخلص من / يذرف|shed tears
+shift|n|تحوّل / نوبة عمل|a night shift
+skeptic|n|متشكك|a skeptic about climate change
+soar|v|يرتفع بشدة / يحلّق|Prices soared.
+sole|adj|وحيد|the sole survivor
+specify|v|يحدد|specify the date
+spectrum|n|طيف|a wide spectrum
+speculate|v|يتكهن|speculate about the future
+sphere|n|كرة / مجال|public sphere
+spontaneous|adj|عفوي|spontaneous laughter
+stance|n|موقف|a firm stance
+statistic|n|إحصائية|official statistics
+steer|v|يوجّه|steer the conversation
+stem from|phr|ينبع من|Problems stem from poverty.
+stimulate|v|يحفّز|stimulate growth
+straightforward|adj|بسيط / مباشر|a straightforward question
+strain|n|ضغط / إجهاد|under strain
+submit|v|يقدّم|submit an application
+subsidy|n|إعانة|government subsidies
+successive|adj|متعاقب|three successive wins
+suppress|v|يقمع / يكبت|suppress anger
+surge|n|اندفاع / ارتفاع مفاجئ|a surge in demand
+suspend|v|يعلّق / يوقف مؤقتاً|suspend a player
+swift|adj|سريع|a swift response
+symbolic|adj|رمزي|a symbolic gesture
+tackle|v|يعالج / يتصدى لـ|tackle the problem
+tangible|adj|ملموس|tangible benefits
+terminate|v|ينهي|terminate a contract
+testify|v|يشهد|testify in court
+texture|n|ملمس|a smooth texture
+threshold|n|عتبة|the pain threshold
+trait|n|سمة|personality traits
+transition|n|انتقال|a smooth transition
+transparent|adj|شفاف|a transparent process
+trauma|n|صدمة|emotional trauma
+uphold|v|يدعم / يؤيد|uphold the law
+utilize|v|يستخدم|utilize resources
+utmost|adj|أقصى|of the utmost importance
+venue|n|مكان (الحدث)|the venue for the wedding
+verify|v|يتحقق من|verify your email
+via|prep|عبر|via email
+violate|v|ينتهك|violate the rules
+virtually|adv|تقريباً / فعلياً|virtually impossible
+vivid|adj|حي / زاهٍ|a vivid memory
+voluntary|adj|تطوعي / اختياري|voluntary work
+whereby|conj|بموجبه / حيث|a system whereby users pay monthly
+withdraw|v|يسحب / ينسحب|withdraw money
+witness|v|يشهد / يعاين|witness an accident
+worthwhile|adj|جدير بالعناء|a worthwhile experience

@@ -1,0 +1,100 @@
+# daily life & travel
+## 1
+accommodation|n|سكن / مكان إقامة|We found cheap accommodation near the beach.
+appointment|n|موعد|I have a dentist appointment at 3.
+baggage|n|أمتعة|Please collect your baggage here.
+bargain|n|صفقة رابحة / سعر مغرٍ|This jacket was a real bargain.
+boarding pass|n|بطاقة صعود الطائرة|Show your boarding pass at the gate.
+booking|n|حجز|I made a booking for two nights.
+border|n|حدود|We crossed the border at midnight.
+cancel|v|يلغي|The flight was cancelled due to fog.
+cash|n|نقد / كاش|Do you accept cash?
+check in|phr|يسجل الوصول|We checked in at the hotel at noon.
+commute|v|يتنقل يومياً للعمل|I commute to work by metro.
+customs|n|الجمارك|We waited an hour at customs.
+delay|n|تأخير|There was a two-hour delay.
+departure|n|مغادرة / إقلاع|Departure is at 8 a.m.
+destination|n|وجهة|Paris is a popular destination.
+discount|n|خصم|Students get a 10% discount.
+emergency|n|حالة طارئة|In an emergency, call 997.
+fare|n|أجرة|How much is the taxi fare?
+furniture|n|أثاث|We bought new furniture for the living room.
+grocery|n|بقالة|I need to do some grocery shopping.
+guidebook|n|دليل سياحي|The guidebook recommends this museum.
+household|n|الأسرة / المنزل|household chores
+journey|n|رحلة|The journey took six hours.
+landlord|n|مالك العقار / المؤجر|The landlord raised the rent.
+luggage|n|أمتعة|How much luggage can I take?
+neighborhood|n|حي|We live in a quiet neighborhood.
+passenger|n|راكب|All passengers must wear seat belts.
+receipt|n|إيصال|Keep the receipt in case you return it.
+refund|n|استرداد المال|I'd like a refund, please.
+rent|n|إيجار|The rent is due on the first of the month.
+reservation|n|حجز|I have a reservation under the name Ahmed.
+schedule|n|جدول|What's your schedule for tomorrow?
+sightseeing|n|زيارة المعالم|We went sightseeing in Rome.
+souvenir|n|تذكار|I bought a souvenir for my sister.
+traffic jam|n|ازدحام مروري|We were stuck in a traffic jam.
+utility bill|n|فاتورة الخدمات|Our utility bills are high in summer.
+vehicle|n|مركبة|Park your vehicle here.
+voyage|n|رحلة بحرية|a long sea voyage
+wallet|n|محفظة|I lost my wallet on the bus.
+recipe|n|وصفة طبخ|Can I have the recipe for this cake?
+ingredient|n|مكوّن|Mix all the ingredients together.
+chore|n|عمل منزلي روتيني|Washing dishes is my least favorite chore.
+errand|n|مشوار / مهمة صغيرة|I have some errands to run.
+leftovers|n|بقايا الطعام|We ate the leftovers for lunch.
+itinerary|n|برنامج الرحلة|Here is our travel itinerary.
+## 2
+amenities|n|مرافق / وسائل راحة|The hotel has excellent amenities.
+commuter|n|متنقل يومي|The train was full of commuters.
+congestion|n|ازدحام|Traffic congestion is a big problem.
+detour|n|طريق التفافي|We took a detour because of roadworks.
+deposit|n|عربون / تأمين|You need to pay a deposit.
+expire|v|ينتهي صلاحيته|My passport expires next month.
+fragile|adj|قابل للكسر|Be careful; the box is fragile.
+hospitality|n|كرم الضيافة|Thank you for your hospitality.
+layover|n|توقف ترانزيت|We had a five-hour layover in Dubai.
+lease|n|عقد إيجار|We signed a one-year lease.
+mortgage|n|رهن عقاري|They took out a mortgage to buy the house.
+overdue|adj|متأخر عن موعده|The rent is overdue.
+pedestrian|n|مشاة / راجل|This street is for pedestrians only.
+renovate|v|يجدد / يرمم|They renovated the kitchen.
+resident|n|ساكن / مقيم|Local residents complained about the noise.
+spacious|adj|فسيح / واسع|The apartment is bright and spacious.
+tenant|n|مستأجر|The tenants pay rent monthly.
+toll|n|رسوم الطريق|We paid a toll to cross the bridge.
+turbulence|n|اضطرابات جوية|We hit some turbulence during the flight.
+vacancy|n|غرفة شاغرة / وظيفة شاغرة|The hotel has no vacancies.
+warranty|n|ضمان|The TV has a two-year warranty.
+appliance|n|جهاز منزلي|kitchen appliances
+budget|n|ميزانية|We're traveling on a tight budget.
+convenient|adj|مريح / مناسب|Is Monday convenient for you?
+cuisine|n|مطبخ (نوع طعام)|I love Lebanese cuisine.
+exotic|adj|غريب / من بلاد بعيدة|exotic fruits
+remote|adj|نائي / بعيد|a remote village in the mountains
+scenic|adj|ذو مناظر خلابة|We took the scenic route.
+transit|n|عبور / نقل|public transit
+upgrade|v|يرقّي|They upgraded us to business class.
+## 3
+dilapidated|adj|متهالك / آيل للسقوط|a dilapidated old house
+excursion|n|رحلة قصيرة / نزهة|We went on an excursion to the coast.
+expatriate|n|مغترب / وافد|Many expatriates live in Riyadh.
+frugal|adj|مقتصد|They live a frugal life.
+indulge|v|ينغمس / يدلل نفسه|I indulged in a piece of cake.
+lavish|adj|فاخر / مسرف|a lavish wedding
+nomad|n|بدوي رحّال|Desert nomads move with their animals.
+quaint|adj|غريب بشكل جذاب / قديم ساحر|a quaint little village
+refurbish|v|يجدد / يعيد تأهيل|The hotel was recently refurbished.
+secluded|adj|منعزل / منزوٍ|a secluded beach
+wanderlust|n|شغف السفر|My wanderlust took me around the world.
+jet lag|n|إرهاق فرق التوقيت|I'm still suffering from jet lag.
+haggle|v|يساوم على السعر|Tourists often haggle in the market.
+squander|v|يبدد / يهدر|He squandered his savings.
+sojourn|n|إقامة مؤقتة|a brief sojourn in London
+## 4
+peripatetic|adj|متنقل / جوّال|a peripatetic lifestyle
+itinerant|adj|متجول / متنقل|an itinerant salesman
+sumptuous|adj|فخم / باذخ|a sumptuous feast
+palatial|adj|فخم كالقصور|a palatial villa
+salubrious|adj|صحي / ملائم للصحة|a salubrious climate

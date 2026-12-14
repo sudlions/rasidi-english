@@ -1,0 +1,135 @@
+# business & finance
+## 1
+advertise|v|يعلن عن|They advertise on social media.
+agreement|n|اتفاقية|Both sides signed the agreement.
+apply for|phr|يتقدم بطلب لـ|She applied for a job at the bank.
+branch|n|فرع|The bank has a branch near my house.
+career|n|مسيرة مهنية|He started his career as a teacher.
+client|n|عميل|We have a meeting with a new client.
+colleague|n|زميل عمل|My colleagues are very helpful.
+company|n|شركة|She works for a large company.
+competition|n|منافسة|There's a lot of competition in this market.
+contract|n|عقد|He signed a two-year contract.
+customer|n|زبون / عميل|The customer is always right.
+deadline|n|موعد نهائي|The deadline is next Friday.
+department|n|قسم / إدارة|She works in the sales department.
+earn|v|يكسب|How much do you earn a month?
+employee|n|موظف|The company has 200 employees.
+employer|n|صاحب العمل|My employer pays for my training.
+expense|n|نفقة / مصروف|Travel expenses are paid by the company.
+factory|n|مصنع|He works in a car factory.
+hire|v|يوظف / يستأجر|They hired three new engineers.
+income|n|دخل|What is your monthly income?
+interview|n|مقابلة|I have a job interview tomorrow.
+invest|v|يستثمر|He invested his money in gold.
+loan|n|قرض|She took out a loan to buy a car.
+manager|n|مدير|I need to speak to the manager.
+market|n|سوق|The company plans to enter the Asian market.
+meeting|n|اجتماع|The meeting starts at 10.
+negotiate|v|يتفاوض|We negotiated a better price.
+organize|v|ينظّم|She organized the conference.
+owner|n|مالك|He is the owner of a small shop.
+product|n|منتج|This product is made in Saudi Arabia.
+profit|n|ربح|The company made a big profit.
+promote|v|يرقّي / يروّج|She was promoted to manager.
+purchase|v|يشتري|You can purchase tickets online.
+retire|v|يتقاعد|My father retired at 60.
+salary|n|راتب|He earns a good salary.
+staff|n|طاقم الموظفين|All staff must attend the meeting.
+supplier|n|مورّد|We changed our supplier.
+tax|n|ضريبة|Prices include tax.
+trade|n|تجارة|International trade is growing.
+unemployed|adj|عاطل عن العمل|He has been unemployed for a year.
+resign|v|يستقيل|She resigned from her job.
+brand|n|علامة تجارية|It's a famous brand of shoes.
+budget|n|ميزانية|We need to stay within budget.
+cost|n|تكلفة|The cost of living is rising.
+debt|n|دين|He paid off all his debts.
+## 2
+acquisition|n|استحواذ|The company announced the acquisition of a rival.
+asset|n|أصل / ميزة|Her experience is a great asset.
+audit|n|تدقيق مالي|The annual audit found no problems.
+bankrupt|adj|مفلس|The company went bankrupt.
+benchmark|n|معيار مرجعي|This is the benchmark for quality.
+bid|n|عرض / مناقصة|They made a bid for the contract.
+board of directors|n|مجلس الإدارة|The board of directors approved the plan.
+bonus|n|مكافأة|Employees received a year-end bonus.
+capital|n|رأس مال|We need capital to start the business.
+commission|n|عمولة|He earns a commission on every sale.
+consumer|n|مستهلك|Consumers want lower prices.
+corporate|adj|خاص بالشركات|corporate culture
+currency|n|عملة|The local currency is the riyal.
+dividend|n|أرباح موزعة على المساهمين|The company paid a dividend.
+entrepreneur|n|رائد أعمال|She is a successful entrepreneur.
+equity|n|حقوق ملكية / إنصاف|He owns 20% of the equity.
+estimate|n|تقدير|Can you give me an estimate?
+export|v|يصدّر|Saudi Arabia exports oil.
+import|v|يستورد|We import cars from Japan.
+inflation|n|التضخم|Inflation is rising.
+inventory|n|مخزون / جرد|We check the inventory every month.
+invoice|n|فاتورة|Please send the invoice by email.
+launch|v|يطلق|They launched a new product.
+liability|n|التزام / مسؤولية قانونية|The company has huge liabilities.
+merger|n|اندماج|The merger created a giant company.
+outsource|v|يسند إلى جهة خارجية|They outsource customer service.
+partnership|n|شراكة|We formed a partnership with them.
+portfolio|n|محفظة / ملف أعمال|an investment portfolio
+proposal|n|اقتراح / عرض|They accepted our proposal.
+quarter|n|ربع سنة|Profits rose in the second quarter.
+recession|n|ركود اقتصادي|The country is in a recession.
+recruit|v|يوظف / يجنّد|We recruit graduates every year.
+revenue|n|إيرادات|Annual revenue reached $5 million.
+shareholder|n|مساهم|Shareholders voted for the change.
+stock|n|أسهم / مخزون|He bought stock in the company.
+strategy|n|استراتيجية|We need a new marketing strategy.
+subsidiary|n|شركة تابعة|It's a subsidiary of a larger group.
+target|n|هدف / مستهدف|We reached our sales target.
+turnover|n|حجم المبيعات / دوران الموظفين|The company has a high staff turnover.
+wholesale|adj|بالجملة|wholesale prices
+retail|n|التجزئة|She works in retail.
+deadline|n|موعد نهائي|We met the deadline.
+efficiency|n|كفاءة|We improved efficiency by 20%.
+forecast|n|توقع / تنبؤ|The sales forecast looks good.
+headquarters|n|المقر الرئيسي|The headquarters is in Riyadh.
+## 3
+amortization|n|استهلاك الدين على أقساط|loan amortization
+arbitration|n|تحكيم|The dispute went to arbitration.
+austerity|n|تقشف|austerity measures
+collateral|n|ضمان / رهن|He used his house as collateral.
+conglomerate|n|تكتل شركات|a media conglomerate
+depreciation|n|انخفاض القيمة / إهلاك|depreciation of the currency
+diversify|v|ينوّع|The company diversified into tourism.
+due diligence|n|العناية الواجبة / الفحص النافي للجهالة|We carried out due diligence before buying.
+fiscal|adj|مالي (حكومي)|the fiscal year
+incumbent|n|شاغل المنصب الحالي|the incumbent CEO
+insolvency|n|إعسار / عجز عن السداد|The firm faced insolvency.
+leverage|v|يستفيد من / يرفع مالياً|Leverage your strengths.
+liquidity|n|سيولة|The bank has enough liquidity.
+monopoly|n|احتكار|The company has a monopoly on the market.
+procurement|n|المشتريات / التوريد|the procurement department
+remuneration|n|أجر / تعويض|remuneration package
+scalable|adj|قابل للتوسع|a scalable business model
+stakeholder|n|صاحب مصلحة|We consulted all stakeholders.
+subsidy|n|إعانة / دعم حكومي|farm subsidies
+surplus|n|فائض|a budget surplus
+tariff|n|تعريفة جمركية|import tariffs
+venture|n|مشروع (مغامرة تجارية)|a joint venture
+volatility|n|التقلب|market volatility
+yield|n|عائد|a high-yield investment
+deficit|n|عجز|a trade deficit
+lucrative|adj|مربح|a lucrative contract
+negotiation|n|مفاوضة|The negotiations lasted months.
+incentivize|v|يحفّز|We incentivize good performance.
+streamline|v|يبسّط / يرشّد|We streamlined the process.
+overhead|n|التكاليف العامة|We need to cut overheads.
+## 4
+fiduciary|adj|ائتماني / قائم على الثقة|a fiduciary duty
+pecuniary|adj|مالي / نقدي|pecuniary interests
+remunerative|adj|مُجزٍ / مربح|a remunerative job
+solvency|n|ملاءة مالية|The bank's solvency was questioned.
+mercantile|adj|تجاري|mercantile law
+emolument|n|أجر / مكافأة|emoluments of office
+parsimonious|adj|بخيل / مقتّر|a parsimonious budget
+avarice|n|جشع|driven by avarice
+pecuniary loss|n|خسارة مالية|He suffered a pecuniary loss.
+consortium|n|اتحاد شركات|a consortium of banks

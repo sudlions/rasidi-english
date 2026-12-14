@@ -1,0 +1,79 @@
+# daily life (2)
+## 1
+alarm clock|n|منبه|My alarm clock didn't ring.
+apron|n|مريلة|Put on an apron before cooking.
+attic|n|علّية|Old boxes are in the attic.
+basement|n|قبو|The basement is cold.
+bill|n|فاتورة|Can we have the bill, please?
+blanket|n|بطانية|It's cold; get a blanket.
+brochure|n|كتيّب تعريفي|a travel brochure
+cupboard|n|خزانة|The cups are in the cupboard.
+curtain|n|ستارة|Close the curtains.
+dessert|n|حلوى (بعد الأكل)|What's for dessert?
+drawer|n|درج|The keys are in the top drawer.
+fridge|n|ثلاجة|Put the milk in the fridge.
+garage|n|مرآب|The car is in the garage.
+haircut|n|قصة شعر|I need a haircut.
+hanger|n|علاقة ملابس|Hang your shirt on a hanger.
+iron|v|يكوي|I need to iron my shirt.
+kettle|n|غلاية|Put the kettle on.
+laundry|n|غسيل الملابس|I do the laundry on Saturdays.
+mall|n|مركز تسوق|Let's meet at the mall.
+mess|n|فوضى|What a mess!
+oven|n|فرن|Bake it in the oven.
+parcel|n|طرد|A parcel arrived for you.
+pillow|n|وسادة|a soft pillow
+plumber|n|سبّاك|Call a plumber; the pipe is leaking.
+queue|n|طابور|There was a long queue.
+roundabout|n|دوّار|Turn left at the roundabout.
+sink|n|حوض المغسلة|The dishes are in the sink.
+slippers|n|خُفّ / شبشب|Where are my slippers?
+stain|n|بقعة|a coffee stain
+stove|n|موقد|The pot is on the stove.
+timetable|n|جدول مواعيد|the bus timetable
+towel|n|منشفة|a clean towel
+vacuum|v|يكنس بالمكنسة الكهربائية|I vacuumed the carpet.
+wardrobe|n|خزانة ملابس|My wardrobe is full.
+hairdresser|n|مصفف شعر|She works as a hairdresser.
+## 2
+appetite|n|شهية|I've lost my appetite.
+bland|adj|بلا طعم / باهت|The soup is bland.
+crispy|adj|مقرمش|crispy chicken
+cutlery|n|أدوات المائدة|Put the cutlery on the table.
+dairy|n|منتجات الألبان|dairy products
+dine|v|يتناول العشاء|We dined at a fancy restaurant.
+grill|v|يشوي|grill the meat
+leak|n|تسرب|a gas leak
+maintenance|n|صيانة|car maintenance
+nutritious|adj|مغذٍّ|a nutritious meal
+outfit|n|طقم ملابس|a nice outfit
+overcrowded|adj|مكتظ|an overcrowded bus
+punctual|adj|دقيق في المواعيد|Please be punctual.
+recharge|v|يعيد الشحن|recharge your phone
+routine|n|روتين|my morning routine
+season|v|يتبّل|Season with salt and pepper.
+spicy|adj|حار / متبّل|spicy food
+stale|adj|بائت|stale bread
+subscription|n|اشتراك|a monthly subscription
+tidy|adj|مرتب|Keep your room tidy.
+unpack|v|يفرغ الحقيبة|I haven't unpacked yet.
+vending machine|n|آلة بيع ذاتي|a snack vending machine
+wrinkle|n|تجعّد|wrinkles in the shirt
+gourmet|adj|ذوّاقة / فاخر|gourmet food
+cozy|adj|دافئ ومريح|a cozy room
+clutter|n|فوضى / كراكيب|Get rid of the clutter.
+neat|adj|أنيق / مرتب|neat handwriting
+groceries|n|مشتريات البقالة|Put the groceries away.
+fasten|v|يربط / يُحكم|Fasten your seat belt.
+reschedule|v|يعيد جدولة|Can we reschedule the meeting?
+## 3
+abode|n|مسكن|my humble abode
+culinary|adj|طهوي / خاص بالطبخ|culinary skills
+decluttering|n|التخلص من الكراكيب|Decluttering makes me feel calm.
+domesticity|n|الحياة المنزلية|a life of domesticity
+leisurely|adj|متمهل / بلا عجلة|a leisurely walk
+mundane|adj|روتيني ممل|mundane chores
+procrastinate|v|يماطل / يسوّف|Stop procrastinating!
+sustenance|n|قوت / غذاء|daily sustenance
+thrifty|adj|مقتصد|a thrifty shopper
+unwind|v|يسترخي|I unwind by reading.

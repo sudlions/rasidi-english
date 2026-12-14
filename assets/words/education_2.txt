@@ -1,0 +1,39 @@
+# education (2)
+## 1
+blackboard|n|سبورة|Write it on the blackboard.
+cheat|v|يغش|Don't cheat in exams.
+classmate|n|زميل دراسة|my classmate
+dictionary|n|قاموس|Use a dictionary.
+exam|n|امتحان|a math exam
+grade|n|درجة / صف|good grades
+homework|n|واجب منزلي|Finish your homework.
+kindergarten|n|روضة أطفال|My son goes to kindergarten.
+library|n|مكتبة|the school library
+mark|n|علامة / درجة|full marks
+notebook|n|دفتر|Write it in your notebook.
+principal|n|مدير مدرسة|the school principal
+quiz|n|اختبار قصير|a pop quiz
+spell|v|يتهجى|How do you spell it?
+timetable|n|جدول الحصص|the school timetable
+## 2
+bachelor's degree|n|درجة البكالوريوس|a bachelor's degree in law
+campus|n|الحرم الجامعي|life on campus
+compulsory|adj|إلزامي|compulsory education
+distance learning|n|التعليم عن بعد|distance learning courses
+dropout|n|متسرب من الدراسة|a high school dropout
+e-learning|n|التعلم الإلكتروني|e-learning platforms
+extracurricular|adj|لا صفي|extracurricular activities
+fluency|n|الطلاقة|improve your fluency
+graduate|n|خريج|a university graduate
+handout|n|ورقة توزع على الطلاب|Read the handout.
+lecturer|n|محاضر|a university lecturer
+master's degree|n|درجة الماجستير|a master's degree
+mentor|n|مرشد / موجّه|a career mentor
+presentation|n|عرض تقديمي|give a presentation
+research paper|n|ورقة بحثية|publish a research paper
+## 3
+accreditation|n|اعتماد أكاديمي|university accreditation
+alumni|n|الخريجون القدامى|the alumni association
+bibliography|n|قائمة المراجع|Add a bibliography.
+doctorate|n|الدكتوراه|She has a doctorate in physics.
+lifelong learning|n|التعلم مدى الحياة|the value of lifelong learning

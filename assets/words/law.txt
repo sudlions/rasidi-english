@@ -1,0 +1,100 @@
+# law & politics
+## 1
+arrest|v|يعتقل|The police arrested two men.
+court|n|محكمة|The case went to court.
+crime|n|جريمة|Crime is falling in the city.
+criminal|n|مجرم|The criminal was sent to prison.
+election|n|انتخابات|The election is in May.
+government|n|حكومة|The government announced new laws.
+guilty|adj|مذنب|The jury found him guilty.
+innocent|adj|بريء|He says he is innocent.
+judge|n|قاضٍ|The judge gave him five years.
+law|n|قانون|It's against the law.
+lawyer|n|محامٍ|You should talk to a lawyer.
+legal|adj|قانوني|Is it legal to park here?
+illegal|adj|غير قانوني|It's illegal to drive without a license.
+minister|n|وزير|the Minister of Education
+police|n|الشرطة|Call the police!
+politician|n|سياسي|He is a famous politician.
+prison|n|سجن|He spent ten years in prison.
+punish|v|يعاقب|He was punished for lying.
+rights|n|حقوق|human rights
+rule|n|قاعدة|Follow the rules.
+steal|v|يسرق|Someone stole my bike.
+thief|n|لص|The thief ran away.
+victim|n|ضحية|the victims of the accident
+vote|v|يصوّت|Did you vote in the election?
+witness|n|شاهد|There were no witnesses.
+## 2
+accuse|v|يتهم|He was accused of theft.
+ban|v|يحظر|Smoking is banned in public places.
+campaign|n|حملة|an election campaign
+citizen|n|مواطن|Every citizen has the right to vote.
+constitution|n|دستور|The constitution protects freedom.
+convict|v|يُدين|He was convicted of murder.
+democracy|n|الديمقراطية|the principles of democracy
+evidence|n|أدلة|There wasn't enough evidence.
+fine|n|غرامة|He got a parking fine.
+fraud|n|احتيال|He was arrested for fraud.
+investigation|n|تحقيق|The police began an investigation.
+jury|n|هيئة المحلفين|The jury reached a verdict.
+legislation|n|تشريع|new environmental legislation
+parliament|n|البرلمان|The bill passed in parliament.
+policy|n|سياسة|the government's economic policy
+prosecute|v|يقاضي / يلاحق قضائياً|Trespassers will be prosecuted.
+regulation|n|لائحة / تنظيم|safety regulations
+sentence|n|حكم (قضائي)|a life sentence
+suspect|n|مشتبه به|The suspect was arrested.
+trial|n|محاكمة|The trial lasted two weeks.
+verdict|n|حكم / قرار المحلفين|a guilty verdict
+violate|v|ينتهك|They violated the agreement.
+authority|n|سلطة|the local authorities
+treaty|n|معاهدة|a peace treaty
+reform|n|إصلاح|political reform
+corruption|n|فساد|They promised to fight corruption.
+diplomat|n|دبلوماسي|a foreign diplomat
+federal|adj|اتحادي / فدرالي|the federal government
+opposition|n|المعارضة|the opposition party
+sanction|n|عقوبة|economic sanctions
+## 3
+acquit|v|يبرّئ|The jury acquitted her.
+allegation|n|ادعاء / اتهام|allegations of corruption
+amendment|n|تعديل|a constitutional amendment
+appeal|n|استئناف|He lost his appeal.
+bureaucracy|n|بيروقراطية|too much bureaucracy
+clause|n|بند|a clause in the contract
+compliance|n|امتثال|compliance with the law
+custody|n|حضانة / احتجاز|He was taken into custody.
+defendant|n|المدعى عليه|The defendant pleaded not guilty.
+plaintiff|n|المدّعي|The plaintiff asked for compensation.
+enforce|v|يطبّق / يفرض|The police enforce the law.
+immunity|n|حصانة|diplomatic immunity
+jurisdiction|n|اختصاص قضائي|outside our jurisdiction
+legitimacy|n|شرعية|the legitimacy of the government
+litigation|n|التقاضي|costly litigation
+negligence|n|إهمال|medical negligence
+precedent|n|سابقة|The case set a precedent.
+ratify|v|يصادق على|The treaty was ratified.
+sovereignty|n|السيادة|national sovereignty
+statute|n|قانون مكتوب / تشريع|a statute of limitations
+testimony|n|شهادة|her testimony in court
+tribunal|n|محكمة خاصة|an international tribunal
+veto|n|حق النقض / الفيتو|The president used his veto.
+coalition|n|ائتلاف|a coalition government
+referendum|n|استفتاء|a national referendum
+## 4
+abrogate|v|يُلغي (قانوناً أو اتفاقاً)|The treaty was abrogated.
+adjudicate|v|يفصل في / يحكم|adjudicate a dispute
+culpable|adj|مُلام / مستحق للعقاب|He was held culpable.
+demagogue|n|ديماغوجي / مهيّج للجماهير|a dangerous demagogue
+disenfranchise|v|يحرم من حق التصويت|Thousands were disenfranchised.
+exonerate|v|يبرّئ تماماً|The report exonerated him.
+filibuster|n|عرقلة برلمانية بالإطالة|a filibuster in the Senate
+indictment|n|لائحة اتهام|an indictment for fraud
+jurisprudence|n|فقه القانون|Islamic jurisprudence
+partisan|adj|حزبي / متحيز|partisan politics
+perjury|n|شهادة الزور|He was charged with perjury.
+plenipotentiary|n|مفوض مطلق الصلاحية|a minister plenipotentiary
+promulgate|v|يُصدر / يُعلن (قانوناً)|The law was promulgated.
+subpoena|n|أمر استدعاء|He received a subpoena.
+usurp|v|يغتصب (سلطة)|He usurped the throne.

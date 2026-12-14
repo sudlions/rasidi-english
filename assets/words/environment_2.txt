@@ -1,0 +1,49 @@
+# environment (2)
+## 1
+breeze|n|نسيم|a cool breeze
+cliff|n|جرف / منحدر صخري|the edge of the cliff
+dust|n|غبار|The car is covered in dust.
+fog|n|ضباب|thick fog
+hill|n|تل|a small hill
+humid|adj|رطب|It's very humid in Jeddah.
+island|n|جزيرة|a tropical island
+lightning|n|برق|thunder and lightning
+ocean|n|محيط|the Indian Ocean
+palm tree|n|نخلة|a palm tree
+rainbow|n|قوس قزح|a beautiful rainbow
+sand|n|رمل|the hot sand
+soil|n|تربة|rich soil
+thunder|n|رعد|loud thunder
+wave|n|موجة|big waves
+## 2
+avalanche|n|انهيار جليدي|The avalanche buried the village.
+bush|n|شجيرة|a rose bush
+canyon|n|وادٍ عميق|the Grand Canyon
+coral reef|n|شعاب مرجانية|Red Sea coral reefs
+crop|n|محصول|wheat crops
+dam|n|سد|They built a dam.
+drizzle|n|رذاذ|a light drizzle
+endangered species|n|الأنواع المهددة|protect endangered species
+heatwave|n|موجة حر|a summer heatwave
+hurricane|n|إعصار|The hurricane hit Florida.
+landfill|n|مكب نفايات|plastic in landfills
+litter|n|قمامة متناثرة|Don't drop litter.
+oasis|n|واحة|Al-Ahsa oasis
+ozone layer|n|طبقة الأوزون|damage to the ozone layer
+predator|n|حيوان مفترس|Lions are predators.
+reservoir|n|خزان مياه|the city's water reservoir
+smog|n|ضباب دخاني|smog over the city
+tide|n|المد والجزر|high tide
+wind turbine|n|توربين رياح|wind turbines on the hill
+wilderness|n|البرية|lost in the wilderness
+## 3
+aquifer|n|طبقة مياه جوفية|underground aquifers
+carbon neutral|adj|محايد كربونياً|a carbon-neutral city
+conservationist|n|ناشط في الحفاظ على البيئة|a wildlife conservationist
+contamination|n|تلوث|water contamination
+ecotourism|n|السياحة البيئية|ecotourism in AlUla
+groundwater|n|المياه الجوفية|groundwater levels
+monsoon|n|الرياح الموسمية|the monsoon season
+permafrost|n|التربة الصقيعية|melting permafrost
+salinity|n|الملوحة|soil salinity
+topography|n|التضاريس|the topography of the area

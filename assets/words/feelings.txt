@@ -1,0 +1,160 @@
+# feelings & personality
+## 1
+anxious|adj|قلق|She was anxious about the results.
+ashamed|adj|خجلان / يشعر بالعار|He was ashamed of his behavior.
+bored|adj|يشعر بالملل|I'm bored; let's go out.
+calm|adj|هادئ|Stay calm and listen.
+cheerful|adj|مرح / مبتهج|She is always cheerful in the morning.
+confused|adj|مرتبك / محتار|I'm confused about the directions.
+curiosity|n|فضول|Curiosity is the start of learning.
+delighted|adj|مسرور جداً|I'm delighted to meet you.
+depressed|adj|مكتئب|He felt depressed after losing his job.
+disappointed|adj|خائب الأمل|I was disappointed with the film.
+embarrassed|adj|محرج|I felt embarrassed when I fell.
+emotion|n|عاطفة / شعور|She hid her emotions well.
+envy|n|حسد / غيرة|He looked at her car with envy.
+excitement|n|حماس / إثارة|The children couldn't hide their excitement.
+fear|n|خوف|He has a fear of heights.
+frightened|adj|خائف|The child was frightened by the dog.
+frustrated|adj|محبط|I get frustrated when my computer is slow.
+grateful|adj|ممتن|I'm grateful for your support.
+guilty|adj|مذنب / يشعر بالذنب|I feel guilty about forgetting her birthday.
+honest|adj|صادق / أمين|Please be honest with me.
+hopeful|adj|متفائل / مفعم بالأمل|We are hopeful about the future.
+jealous|adj|غيور|He gets jealous easily.
+kind|adj|لطيف / طيب|It's kind of you to help.
+lazy|adj|كسول|Don't be lazy; finish your work.
+lonely|adj|وحيد|She felt lonely in the new city.
+mood|n|مزاج|He's in a good mood today.
+miserable|adj|بائس / تعيس|I felt miserable with the flu.
+polite|adj|مهذب|Always be polite to customers.
+proud|adj|فخور|I'm proud of you.
+relaxed|adj|مسترخٍ|I feel relaxed after a holiday.
+relieved|adj|مرتاح (بعد قلق)|I was relieved to hear the news.
+rude|adj|وقح / غير مهذب|It's rude to interrupt.
+sensitive|adj|حساس|She is very sensitive to criticism.
+shy|adj|خجول|He's too shy to speak in public.
+stress|n|ضغط نفسي / توتر|Work causes a lot of stress.
+stubborn|adj|عنيد|He's too stubborn to change his mind.
+upset|adj|منزعج / مستاء|She was upset by his words.
+selfish|adj|أناني|Don't be so selfish.
+brave|adj|شجاع|The brave firefighter saved the child.
+furious|adj|غاضب جداً|My father was furious with me.
+## 2
+admiration|n|إعجاب|I have great admiration for her.
+affection|n|مودة / حنان|She shows a lot of affection for her kids.
+aggressive|adj|عدواني|The dog became aggressive.
+ambitious|adj|طموح|She is ambitious and hardworking.
+arrogant|adj|متغطرس / متكبر|He's arrogant and never listens.
+bitter|adj|مرير / حاقد|She felt bitter about the divorce.
+compassion|n|تعاطف / رحمة|Show compassion to those in need.
+considerate|adj|مراعٍ لمشاعر الآخرين|It was considerate of you to call.
+content|adj|قانع / راضٍ|He is content with his simple life.
+courage|n|شجاعة|It takes courage to say no.
+cynical|adj|متهكم / متشائم من نوايا الناس|He's cynical about politicians.
+decisive|adj|حاسم / قاطع|A leader must be decisive.
+desperate|adj|يائس / في أمسّ الحاجة|He was desperate for money.
+devastated|adj|محطم / مفجوع|She was devastated by the news.
+dignity|n|كرامة|Treat everyone with dignity.
+empathy|n|التعاطف / التقمص الوجداني|Good doctors have empathy.
+enthusiasm|n|حماس|He spoke with great enthusiasm.
+exhausted|adj|منهك|I'm exhausted after the trip.
+gratitude|n|امتنان|I want to express my gratitude.
+grief|n|حزن عميق / أسى|She was overcome with grief.
+humble|adj|متواضع|Despite his success, he remained humble.
+humiliate|v|يُذل / يُهين|He humiliated her in public.
+impatient|adj|نافد الصبر|Don't be impatient; it's coming.
+impulsive|adj|متهور / اندفاعي|Don't make impulsive decisions.
+insecure|adj|غير واثق بنفسه|She feels insecure about her looks.
+integrity|n|نزاهة|He is a man of integrity.
+irritated|adj|متضايق|I was irritated by the noise.
+loyal|adj|مخلص / وفي|Dogs are loyal animals.
+mature|adj|ناضج|She is very mature for her age.
+modest|adj|متواضع|He is modest about his achievements.
+optimistic|adj|متفائل|I'm optimistic about the future.
+outgoing|adj|منفتح اجتماعياً|She is outgoing and friendly.
+overjoyed|adj|في غاية السعادة|They were overjoyed at the birth.
+passionate|adj|شغوف|He is passionate about football.
+pessimistic|adj|متشائم|Don't be so pessimistic.
+reliable|adj|يمكن الاعتماد عليه|He is a reliable friend.
+resentment|n|استياء / ضغينة|She felt resentment towards her boss.
+self-esteem|n|تقدير الذات|Praise can build self-esteem.
+sincere|adj|مخلص / صادق|Please accept my sincere apologies.
+sympathy|n|تعاطف / مواساة|You have my deepest sympathy.
+thoughtful|adj|مراعٍ / متأمل|What a thoughtful gift!
+tolerant|adj|متسامح|We should be tolerant of other views.
+trustworthy|adj|جدير بالثقة|She is honest and trustworthy.
+vain|adj|مغرور / عقيم|He's vain about his appearance.
+wisdom|n|حكمة|Age brings wisdom.
+terrified|adj|مرعوب|I'm terrified of snakes.
+overwhelmed|adj|مغمور / مثقل|I feel overwhelmed by work.
+nostalgia|n|حنين إلى الماضي|He felt nostalgia for his childhood.
+temper|n|طبع / مزاج حاد|He has a bad temper.
+greedy|adj|جشع / طماع|Don't be greedy; share it.
+## 3
+anguish|n|كرب / ألم شديد|She cried out in anguish.
+assertive|adj|حازم / واثق في التعبير|You need to be more assertive at work.
+benign|adj|حميد / لطيف|a benign smile
+compulsive|adj|قهري|a compulsive liar
+conscientious|adj|ذو ضمير / حي الضمير|a conscientious worker
+contempt|n|ازدراء / احتقار|She looked at him with contempt.
+dejected|adj|مكتئب / محبط|He looked dejected after the defeat.
+despair|n|يأس|He was in despair after the loss.
+disillusioned|adj|خائب الأمل بعد وهم|She became disillusioned with politics.
+eccentric|adj|غريب الأطوار|an eccentric old professor
+elated|adj|مبتهج جداً|We were elated by the news.
+exasperated|adj|حانق / ضجر|She was exasperated by the delays.
+fickle|adj|متقلب|Fans can be fickle.
+gullible|adj|ساذج / سهل الخداع|He's so gullible he believes everything.
+hostility|n|عداء|There was open hostility between them.
+indifferent|adj|غير مبالٍ|He seemed indifferent to her pain.
+inhibition|n|كبت / تحفظ|She lost her inhibitions and danced.
+introvert|n|انطوائي|As an introvert, I need time alone.
+extrovert|n|منفتح / اجتماعي|Extroverts enjoy big parties.
+melancholy|n|كآبة / حزن هادئ|a feeling of melancholy
+naive|adj|ساذج|It was naive of me to trust him.
+obsession|n|هوس|He has an obsession with cleanliness.
+perseverance|n|مثابرة|Success comes through perseverance.
+remorse|n|ندم / تأنيب ضمير|He showed no remorse for his crime.
+resolute|adj|عازم / مصمم|She was resolute in her decision.
+restless|adj|قلق / لا يهدأ|The children were restless.
+sentimental|adj|عاطفي|This ring has sentimental value.
+serene|adj|هادئ / صافٍ|a serene smile
+spiteful|adj|حاقد / ضغين|a spiteful comment
+temperament|n|مزاج / طبع|He has a calm temperament.
+vulnerability|n|هشاشة / قابلية للتأثر|She showed her vulnerability.
+wary|adj|حذر / متوجس|Be wary of strangers online.
+apprehension|n|توجس / خوف|with apprehension
+complacency|n|رضا عن النفس / تهاون|Complacency can lead to failure.
+euphoria|n|نشوة / ابتهاج شديد|a feeling of euphoria
+frivolous|adj|طائش / تافه|frivolous spending
+indignant|adj|ساخط|She was indignant at the accusation.
+meek|adj|وديع / خانع|He's meek and never complains.
+petty|adj|تافه / ضيق الأفق|Don't be petty.
+poise|n|اتزان / رباطة جأش|She handled the question with poise.
+## 4
+belligerent|adj|عدواني / محب للقتال|a belligerent attitude
+cantankerous|adj|نكد / سريع الغضب|a cantankerous old man
+churlish|adj|فظ / غير لطيف|It would be churlish to refuse.
+contrite|adj|نادم / تائب|He was contrite about his mistake.
+despondent|adj|يائس / قانط|She became despondent after the rejection.
+diffident|adj|خجول / قليل الثقة|a diffident young man
+disconsolate|adj|حزين لا يُعزّى|He was disconsolate after his loss.
+effusive|adj|مفرط في التعبير|effusive praise
+forlorn|adj|بائس / مهجور|a forlorn figure on the beach
+gregariousness|n|الاجتماعية|His gregariousness made him popular.
+imperturbable|adj|رابط الجأش لا يضطرب|She remained imperturbable.
+irascible|adj|سريع الغضب|an irascible boss
+jovial|adj|بشوش / مرح|a jovial host
+lugubrious|adj|كئيب / حزين المظهر|a lugubrious expression
+magnanimity|n|شهامة / سماحة|He showed magnanimity in victory.
+morose|adj|متجهم / عابس|He was morose and silent.
+petulant|adj|نزق / سريع الانفعال كالأطفال|a petulant child
+pusillanimous|adj|جبان / خوّار|a pusillanimous decision
+querulous|adj|كثير الشكوى|a querulous voice
+rancor|n|حقد / ضغينة|without rancor
+sullen|adj|متجهم / مكفهر|a sullen teenager
+truculent|adj|عدواني / شرس|a truculent reply
+vindictive|adj|انتقامي|a vindictive person
+wistful|adj|حزين مشتاق|a wistful smile
+equable|adj|هادئ الطبع / معتدل|an equable temperament

@@ -1,0 +1,74 @@
+# health (2)
+## 1
+ankle|n|كاحل|I twisted my ankle.
+bone|n|عظم|a broken bone
+bruise|n|كدمة|a bruise on my leg
+check-up|n|فحص دوري|a yearly check-up
+clinic|n|عيادة|a dental clinic
+dentist|n|طبيب أسنان|I'm going to the dentist.
+elbow|n|مرفق / كوع|I hurt my elbow.
+faint|v|يُغمى عليه|She fainted from the heat.
+fit|adj|لائق بدنياً|He keeps fit by running.
+flu|n|إنفلونزا|I've got the flu.
+heart attack|n|نوبة قلبية|He had a heart attack.
+hospital|n|مستشفى|She's in hospital.
+itchy|adj|يسبب الحكة|My skin is itchy.
+muscle|n|عضلة|a pulled muscle
+nausea|n|غثيان|I feel nausea.
+rash|n|طفح جلدي|a skin rash
+sneeze|v|يعطس|He sneezed loudly.
+stomach|n|معدة|My stomach hurts.
+swollen|adj|متورم|a swollen knee
+tooth|n|سن|a bad tooth
+## 2
+blood test|n|تحليل دم|a blood test
+cavity|n|تسوس / تجويف|a tooth cavity
+clinic|n|عيادة|a private clinic
+disability|n|إعاقة|people with disabilities
+first aid|n|الإسعافات الأولية|a first aid kit
+germ|n|جرثومة|Wash your hands to kill germs.
+heartbeat|n|نبضة قلب|a fast heartbeat
+injection|n|حقنة|an injection in the arm
+lung|n|رئة|lung cancer
+migraine|n|صداع نصفي|I have a migraine.
+organ|n|عضو|organ donation
+ointment|n|مرهم|Apply the ointment twice a day.
+overdose|n|جرعة زائدة|a drug overdose
+posture|n|وضعية الجسم|bad posture
+protein|n|بروتين|a high-protein diet
+scar|n|ندبة|a scar on his face
+stitches|n|غُرَز|He needed five stitches.
+stress-related|adj|مرتبط بالتوتر|stress-related illness
+sunburn|n|حروق الشمس|a bad sunburn
+well-being|n|الرفاهية / العافية|mental well-being
+asthma|n|الربو|He has asthma.
+blister|n|بثرة / فقاعة جلدية|a blister on my foot
+cramp|n|تشنج عضلي|a leg cramp
+digestion|n|الهضم|Good for digestion.
+kidney|n|كلية|kidney stones
+liver|n|كبد|liver disease
+mental illness|n|مرض نفسي|mental illness awareness
+nutrient|n|عنصر غذائي|essential nutrients
+paramedic|n|مسعف|The paramedics arrived quickly.
+symptom-free|adj|خالٍ من الأعراض|He's now symptom-free.
+## 3
+antibody|n|جسم مضاد|The test detects antibodies.
+anxiety disorder|n|اضطراب القلق|treatment for anxiety disorder
+biopsy|n|خزعة|a skin biopsy
+clinical trial|n|تجربة سريرية|a clinical trial of the vaccine
+contagion|n|انتقال العدوى|risk of contagion
+dosage|n|جرعة / مقدار الجرعة|the correct dosage
+geriatric|adj|خاص بالشيخوخة|geriatric care
+hypertension|n|ارتفاع ضغط الدم|treat hypertension
+incision|n|شق جراحي|a small incision
+insulin|n|الإنسولين|insulin injections
+intensive care|n|العناية المركزة|in intensive care
+mortality|n|الوفيات|infant mortality
+outpatient|n|مريض خارجي|outpatient clinic
+pediatrician|n|طبيب أطفال|Take her to a pediatrician.
+psychiatrist|n|طبيب نفسي|see a psychiatrist
+remission|n|هدأة المرض|The cancer is in remission.
+respiratory|adj|تنفسي|respiratory infection
+screening|n|فحص كشفي|cancer screening
+sterile|adj|معقم / عقيم|sterile equipment
+syndrome|n|متلازمة|Down syndrome

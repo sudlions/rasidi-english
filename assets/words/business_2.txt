@@ -1,0 +1,100 @@
+# business (2)
+## 1
+account|n|حساب|open a bank account
+apply|v|يتقدم بطلب|apply online
+balance|n|رصيد|Check your account balance.
+boss|n|رئيس / مدير|My boss is on holiday.
+cheque|n|شيك|pay by cheque
+coin|n|عملة معدنية|a gold coin
+deposit|v|يودع|deposit money in the bank
+duty|n|واجب / رسوم|customs duty
+fee|n|رسوم / أتعاب|an entrance fee
+goods|n|بضائع|imported goods
+industry|n|صناعة|the tourism industry
+lend|v|يُقرض|Can you lend me 100 riyals?
+borrow|v|يقترض / يستعير|I borrowed money from my brother.
+office|n|مكتب|Our office is downtown.
+order|n|طلب|place an order
+pay rise|n|زيادة راتب|I asked for a pay rise.
+price|n|سعر|The price went up.
+sale|n|بيع / تخفيضات|Everything is on sale.
+save|v|يدّخر / يوفر|save money
+shift|n|نوبة عمل|I work the night shift.
+spend|v|ينفق|Don't spend too much.
+task|n|مهمة|a daily task
+training|n|تدريب|on-the-job training
+wage|n|أجر|minimum wage
+workplace|n|مكان العمل|safety in the workplace
+## 2
+appraisal|n|تقييم أداء|annual appraisal
+bankruptcy|n|إفلاس|file for bankruptcy
+brainstorm|v|يعصف ذهنياً|Let's brainstorm ideas.
+break even|phr|يغطي التكاليف دون ربح|We broke even this year.
+cash flow|n|التدفق النقدي|cash flow problems
+competitor|n|منافس|our main competitor
+compliance|n|امتثال|regulatory compliance
+cost-effective|adj|فعال من حيث التكلفة|a cost-effective solution
+crowdfunding|n|التمويل الجماعي|They raised money through crowdfunding.
+customer service|n|خدمة العملاء|Call customer service.
+deal|n|صفقة|We closed the deal.
+delegate|n|مندوب|delegates at the conference
+e-commerce|n|التجارة الإلكترونية|the growth of e-commerce
+expenditure|n|إنفاق|public expenditure
+feedback|n|تغذية راجعة / ملاحظات|customer feedback
+freelance|adj|مستقل / عمل حر|a freelance designer
+goodwill|n|السمعة التجارية / حسن النية|a gesture of goodwill
+in charge of|phr|مسؤول عن|She's in charge of marketing.
+interest rate|n|سعر الفائدة|interest rates are rising
+internship|n|تدريب عملي|a summer internship
+job description|n|الوصف الوظيفي|Read the job description.
+logistics|n|الخدمات اللوجستية|logistics company
+market share|n|حصة سوقية|increase market share
+marketing|n|تسويق|digital marketing
+minutes|n|محضر اجتماع|Who's taking the minutes?
+networking|n|بناء العلاقات المهنية|Networking helps your career.
+overtime|n|عمل إضافي|I worked overtime.
+payroll|n|كشف الرواتب|on the payroll
+pension|n|معاش تقاعدي|a state pension
+productivity|n|إنتاجية|increase productivity
+profitable|adj|مربح|a profitable business
+quote|n|عرض سعر|Get a quote first.
+refund|v|يردّ المبلغ|They refunded my money.
+résumé|n|سيرة ذاتية|Send your résumé.
+sponsor|n|راعٍ|the main sponsor
+startup|n|شركة ناشئة|a tech startup
+supply chain|n|سلسلة الإمداد|supply chain problems
+teamwork|n|العمل الجماعي|Teamwork is essential.
+warehouse|n|مستودع|goods in the warehouse
+workload|n|عبء العمل|a heavy workload
+## 3
+accountability|n|المساءلة|corporate accountability
+bottom line|n|الخلاصة / صافي الربح|The bottom line is profit.
+brand awareness|n|الوعي بالعلامة التجارية|increase brand awareness
+commodity|n|سلعة أساسية|commodity prices
+downsizing|n|تقليص العمالة|company downsizing
+equity financing|n|التمويل بالأسهم|equity financing for startups
+foreclosure|n|حبس الرهن / نزع الملكية|home foreclosures
+headhunt|v|يستقطب الكفاءات|She was headhunted by a rival.
+hedge|v|يتحوط|hedge against inflation
+incorporate|v|يؤسس شركة|The company was incorporated in 2010.
+intellectual property|n|الملكية الفكرية|protect intellectual property
+joint venture|n|مشروع مشترك|a joint venture with a Korean firm
+key performance indicator|n|مؤشر أداء رئيسي|track key performance indicators
+liquidate|v|يصفّي|liquidate assets
+mark-up|n|هامش الربح المضاف|a 30% mark-up
+niche|n|سوق متخصصة|a niche market
+outsourcing|n|الاستعانة بمصادر خارجية|outsourcing to India
+paradigm shift|n|تحول جذري|a paradigm shift in retail
+premium|n|علاوة / قسط تأمين|insurance premium
+quarterly|adj|ربع سنوي|quarterly report
+return on investment|n|العائد على الاستثمار|a high return on investment
+revenue stream|n|مصدر دخل|new revenue streams
+spreadsheet|n|جدول بيانات|Put the data in a spreadsheet.
+underwrite|v|يضمن / يكتتب|underwrite the loan
+valuation|n|تقييم|the company's valuation
+## 4
+arbitrage|n|المراجحة|currency arbitrage
+amortize|v|يستهلك (ديناً) على أقساط|amortize the loan
+oligopoly|n|احتكار القلة|an oligopoly of banks
+stagflation|n|الركود التضخمي|a period of stagflation
+usury|n|الربا|Usury is forbidden in Islam.

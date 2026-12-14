@@ -1,0 +1,85 @@
+# media & arts
+## 1
+actor|n|ممثل|He is a famous actor.
+article|n|مقال|I read an interesting article.
+audience|n|جمهور|The audience clapped.
+author|n|مؤلف|Who is the author of this book?
+broadcast|v|يبث|The match will be broadcast live.
+channel|n|قناة|Change the channel.
+character|n|شخصية|the main character in the story
+documentary|n|فيلم وثائقي|a documentary about the ocean
+editor|n|محرر|the editor of the newspaper
+exhibition|n|معرض|an art exhibition
+headline|n|عنوان رئيسي|the newspaper headlines
+journalist|n|صحفي|She works as a journalist.
+magazine|n|مجلة|a fashion magazine
+novel|n|رواية|I'm reading a novel.
+painting|n|لوحة|a famous painting
+performance|n|أداء / عرض|a great performance
+plot|n|حبكة|The plot was very exciting.
+poem|n|قصيدة|He wrote a poem for her.
+publish|v|ينشر|The book was published in 2020.
+review|n|مراجعة / نقد|The film got good reviews.
+scene|n|مشهد|the final scene
+series|n|مسلسل / سلسلة|a TV series
+stage|n|خشبة المسرح|She sang on stage.
+talent|n|موهبة|She has a talent for music.
+viewer|n|مشاهد|millions of viewers
+## 2
+advertisement|n|إعلان|a TV advertisement
+biography|n|سيرة ذاتية|a biography of the king
+censorship|n|رقابة|press censorship
+coverage|n|تغطية إعلامية|news coverage
+critic|n|ناقد|film critics
+genre|n|نوع أدبي أو فني|What genre of music do you like?
+influencer|n|مؤثر|social media influencers
+interview|n|مقابلة|a TV interview
+masterpiece|n|تحفة فنية|This painting is a masterpiece.
+media|n|وسائل الإعلام|the mass media
+narrator|n|راوٍ|The narrator tells the story.
+portray|v|يصوّر / يجسّد|The film portrays his life.
+press|n|الصحافة|freedom of the press
+propaganda|n|دعاية|war propaganda
+publicity|n|دعاية / شهرة|The film got a lot of publicity.
+satire|n|سخرية / هجاء|political satire
+script|n|نص / سيناريو|He wrote the script.
+sculpture|n|منحوتة|a bronze sculpture
+sequel|n|جزء تالٍ|the sequel to the film
+subtitle|n|ترجمة مكتوبة|a film with Arabic subtitles
+tabloid|n|صحيفة شعبية / صفراء|tabloid newspapers
+viral|adj|منتشر بسرعة|The video went viral.
+column|n|عمود صحفي|She writes a weekly column.
+anonymous|adj|مجهول الهوية|an anonymous source
+compose|v|يؤلف (موسيقى)|He composed the music.
+## 3
+aesthetics|n|علم الجمال|the aesthetics of design
+allegory|n|قصة رمزية|The novel is an allegory of war.
+anecdote|n|نادرة / حكاية قصيرة|He told a funny anecdote.
+connotation|n|دلالة ضمنية|The word has a negative connotation.
+editorial|n|افتتاحية|the newspaper's editorial
+eloquence|n|البلاغة / الفصاحة|the eloquence of his speech
+genre fiction|n|الأدب الشعبي|crime and genre fiction
+imagery|n|صور بلاغية|vivid imagery in the poem
+irony|n|مفارقة / سخرية|the irony of the situation
+metaphor|n|استعارة|"Time is money" is a metaphor.
+narrative|n|سرد / رواية|a powerful narrative
+protagonist|n|البطل / الشخصية الرئيسية|the protagonist of the novel
+sensationalism|n|الإثارة الصحفية|media sensationalism
+symbolism|n|الرمزية|religious symbolism
+manuscript|n|مخطوطة|an ancient manuscript
+misinformation|n|معلومات مضللة|the spread of misinformation
+contemporary art|n|الفن المعاصر|a museum of contemporary art
+renowned|adj|ذائع الصيت|a renowned artist
+prose|n|النثر|poetry and prose
+critique|n|نقد|a critique of the novel
+## 4
+denouement|n|حل العقدة / الخاتمة|a surprising denouement
+hyperbole|n|المبالغة|"I've told you a million times" is hyperbole.
+juxtaposition|n|المقابلة / التجاور|the juxtaposition of light and dark
+magnum opus|n|أعظم أعمال الفنان|his magnum opus
+pastiche|n|عمل تقليدي مركّب / محاكاة|a pastiche of old styles
+pathos|n|الشجن / ما يثير الشفقة|the pathos of the scene
+soliloquy|n|مناجاة فردية|Hamlet's soliloquy
+verisimilitude|n|مشابهة الواقع|the verisimilitude of the story
+vernacular|n|اللغة الدارجة|written in the vernacular
+euphemism|n|تلطيف / تعبير ملطَّف|"Passed away" is a euphemism for "died".

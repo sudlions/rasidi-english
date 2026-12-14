@@ -1,0 +1,85 @@
+# education & thinking
+## 1
+assignment|n|واجب / مهمة|I have to finish my assignment.
+attend|v|يحضر|Did you attend the lecture?
+certificate|n|شهادة|a certificate of completion
+course|n|دورة / مقرر|an English course
+degree|n|درجة علمية|a degree in engineering
+fail|v|يرسب / يفشل|He failed the exam.
+graduate|v|يتخرج|She graduated from university last year.
+knowledge|n|معرفة|knowledge is power
+lecture|n|محاضرة|a lecture on history
+memorize|v|يحفظ عن ظهر قلب|Memorize these ten words.
+pass|v|ينجح (في امتحان)|I passed my driving test.
+pupil|n|تلميذ|The school has 500 pupils.
+revise|v|يراجع|I need to revise for my exams.
+scholarship|n|منحة دراسية|She won a scholarship.
+skill|n|مهارة|communication skills
+subject|n|مادة دراسية|My favorite subject is math.
+term|n|فصل دراسي|the first term
+textbook|n|كتاب مدرسي|Open your textbooks.
+tutor|n|معلم خصوصي|He has a math tutor.
+university|n|جامعة|She studies at King Saud University.
+vocabulary|n|مفردات|Build your vocabulary every day.
+grammar|n|قواعد اللغة|English grammar
+fluent|adj|طليق (في اللغة)|He is fluent in three languages.
+pronounce|v|ينطق|How do you pronounce this word?
+translate|v|يترجم|Translate this sentence into Arabic.
+## 2
+academic|adj|أكاديمي|academic achievement
+analysis|n|تحليل|a detailed analysis
+argument|n|حجة / جدال|a strong argument
+curriculum|n|منهج دراسي|the school curriculum
+discipline|n|تخصص / انضباط|academic disciplines
+enroll|v|يسجّل / يلتحق|I enrolled in an online course.
+essay|n|مقال|Write an essay about your city.
+evaluate|v|يقيّم|evaluate the evidence
+faculty|n|كلية / هيئة التدريس|the Faculty of Medicine
+intellectual|adj|فكري / مثقف|intellectual development
+literacy|n|محو الأمية / القدرة على القراءة|adult literacy
+logic|n|منطق|There's no logic in his argument.
+master|v|يتقن|It takes years to master a language.
+motivation|n|دافعية / تحفيز|lack of motivation
+plagiarism|n|سرقة أدبية / انتحال|Plagiarism is a serious offense.
+qualification|n|مؤهل|What qualifications do you have?
+reasoning|n|استدلال / تفكير منطقي|logical reasoning
+reference|n|مرجع|a reference book
+semester|n|فصل دراسي|the spring semester
+thesis|n|أطروحة|a master's thesis
+tuition|n|رسوم دراسية / تدريس|tuition fees
+critical thinking|n|التفكير النقدي|Critical thinking is an essential skill.
+comprehension|n|الفهم / الاستيعاب|reading comprehension
+concentrate|v|يركّز|I can't concentrate with this noise.
+deduce|v|يستنتج|What can you deduce from this?
+## 3
+cognitive|adj|معرفي / إدراكي|cognitive skills
+discourse|n|خطاب|political discourse
+dissertation|n|رسالة دكتوراه|She is writing her dissertation.
+epistemology|n|نظرية المعرفة|a course in epistemology
+erudite|adj|واسع العلم|an erudite scholar
+methodology|n|منهجية|research methodology
+pedagogy|n|علم التربية / أصول التدريس|modern pedagogy
+premise|n|مقدمة منطقية|The argument rests on a false premise.
+rationale|n|مبرر / أساس منطقي|the rationale behind the decision
+rhetoric|n|البلاغة / الخطابة|political rhetoric
+syllabus|n|خطة المقرر|the course syllabus
+synthesize|v|يركّب / يجمع|synthesize information from many sources
+theoretical|adj|نظري|theoretical knowledge
+inference|n|استدلال / استنتاج|draw an inference
+scholar|n|عالم / باحث|an Islamic scholar
+literate|adj|متعلم / يجيد القراءة|computer literate
+proficiency|n|إتقان / كفاءة|English proficiency
+intellect|n|العقل / الذكاء|a man of great intellect
+contemplation|n|تأمل|a moment of contemplation
+cognition|n|الإدراك|human cognition
+## 4
+dialectic|n|الجدلية|Hegel's dialectic
+didacticism|n|النزعة التعليمية الوعظية|the didacticism of the novel
+heuristic|n|طريقة استكشافية|a useful heuristic for learning
+pedantic|adj|متحذلق|a pedantic teacher
+sophistry|n|سفسطة / مغالطة|His argument was pure sophistry.
+tautology|n|حشو / تكرار لا يفيد|"Free gift" is a tautology.
+syllogism|n|قياس منطقي|a classic syllogism
+autodidact|n|متعلم ذاتياً|He was an autodidact who never went to university.
+erudition|n|سعة الاطلاع|a work of great erudition
+polymath|n|موسوعي متعدد المعارف|Ibn Sina was a polymath.
